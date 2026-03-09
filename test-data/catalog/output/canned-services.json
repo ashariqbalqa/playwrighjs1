@@ -1,0 +1,185 @@
+{
+  "cannedServiceRegression": {
+    "cannedServiceName": "CannedService-1772020577729-9151",
+    "categoryName": "Category-1772020577729",
+    "items": {
+      "part": "Brake Pad Set Premium",
+      "labor": "Oil Change Service 1772020173780-5881",
+      "tire": "ACCELERA Pilot Sport 4S 1772020452626",
+      "flatRate": "CannedServiceFlatRate 1771671793739-8158"
+    },
+    "timestamp": "2026-02-25T11:56:40.539Z",
+    "active": true
+  },
+  "cannedServiceWithFee": {
+    "cannedServiceName": "CannedService-1772020608990-2871",
+    "categoryName": "Category-1772020608990",
+    "items": {
+      "part": "Brake Pad Set Premium",
+      "labor": "Oil Change Service 1772020173780-5881",
+      "tire": "ACCELERA Pilot Sport 4S 1772020452626",
+      "flatRate": "CannedServiceFlatRate 1771671793739-8158",
+      "fee": "Environmental Fee Premium 1772019690439"
+    },
+    "itemDetails": [
+      {
+        "rowIndex": 0,
+        "description": "",
+        "taxable": "Yes",
+        "price": "$0.00",
+        "qtyHours": "1.00",
+        "subtotal": "$0.00"
+      },
+      {
+        "rowIndex": 1,
+        "description": "Standard oil change service including filter replacement",
+        "taxable": "Yes",
+        "price": "$60.00",
+        "qtyHours": "1.50",
+        "subtotal": "$90.00"
+      },
+      {
+        "rowIndex": 2,
+        "description": "High-performance summer tire with excellent grip and handling",
+        "taxable": "Yes",
+        "price": "$175.00",
+        "qtyHours": "4.00",
+        "subtotal": "$700.00"
+      },
+      {
+        "rowIndex": 3,
+        "description": "Flat rate for canned service test",
+        "taxable": "No",
+        "price": "$600.00",
+        "qtyHours": "1",
+        "subtotal": "$600.00"
+      },
+      {
+        "rowIndex": 4,
+        "description": "Environmental disposal fee for hazardous materials",
+        "taxable": "Yes",
+        "price": "$8.00",
+        "qtyHours": "1",
+        "subtotal": "$8.00"
+      }
+    ],
+    "timestamp": "2026-02-25T11:57:16.333Z",
+    "active": true
+  },
+  "cannedServiceMinimal": {},
+  "cannedServiceInactive": {
+    "cannedServiceName": "CannedServiceInactive-1771920948695-4401",
+    "categoryName": "CategoryInactive-1771920948695",
+    "items": {
+      "part": "Brake Pad Set Premium",
+      "labor": "Oil Change Service 1770892034079-1364",
+      "tire": "ACCELERA Pilot Sport 4S 1770894066138"
+    },
+    "itemDetails": [
+      {
+        "rowIndex": 0,
+        "description": "Premium quality brake pad set for optimal stopping power",
+        "taxable": "Yes",
+        "price": "$75.00",
+        "qtyHours": "2.00",
+        "subtotal": "$150.00"
+      },
+      {
+        "rowIndex": 1,
+        "description": "Standard oil change service including filter replacement",
+        "taxable": "Yes",
+        "price": "$60.00",
+        "qtyHours": "1.50",
+        "subtotal": "$90.00"
+      },
+      {
+        "rowIndex": 2,
+        "description": "High-performance summer tire with excellent grip and handling",
+        "taxable": "Yes",
+        "price": "$175.00",
+        "qtyHours": "4",
+        "subtotal": "$700.00"
+      }
+    ],
+    "timestamp": "2026-02-24T08:16:10.108Z",
+    "active": false
+  },
+  "cannedServiceNonTaxable": {
+    "cannedServiceName": "CannedServiceNonTaxable-1772020673460-1687",
+    "categoryName": "CategoryNonTaxable-1772020673460",
+    "items": {
+      "part": "Brake Pad Set Economy",
+      "labor": "Brake Service 1772020187534-141",
+      "tire": "ACCELERA Eagle Sport 1772020467948",
+      "flatRate": "CannedServiceFlatRate 1771671793739-8158",
+      "fee": "Shop Supply Fee Standard 1772019709065"
+    },
+    "itemDetails": [
+      {
+        "rowIndex": 0,
+        "description": "Economy brake pad set for standard use",
+        "taxable": "No",
+        "price": "$45.00",
+        "qtyHours": "1.00",
+        "subtotal": "$45.00"
+      },
+      {
+        "rowIndex": 1,
+        "description": "Complete brake inspection and pad replacement",
+        "taxable": "No",
+        "price": "$60.00",
+        "qtyHours": "2.00",
+        "subtotal": "$120.00"
+      },
+      {
+        "rowIndex": 2,
+        "description": "All-season tire for reliable performance",
+        "taxable": "No",
+        "price": "$120.00",
+        "qtyHours": "4.00",
+        "subtotal": "$480.00"
+      },
+      {
+        "rowIndex": 3,
+        "description": "Flat rate for canned service test",
+        "taxable": "No",
+        "price": "$600.00",
+        "qtyHours": "1",
+        "subtotal": "$600.00"
+      },
+      {
+        "rowIndex": 4,
+        "description": "Shop supplies and consumables fee",
+        "taxable": "No",
+        "price": "$5.00",
+        "qtyHours": "1",
+        "subtotal": "$5.00"
+      }
+    ],
+    "timestamp": "2026-02-25T11:58:21.446Z",
+    "active": true
+  },
+  "laborPriceUpdateCannedService": {
+    "cannedServiceName": "CannedServiceLaborUpdate-1771922847475-3632",
+    "laborName": "LaborCannedServiceUpdate 1771922847475-3632",
+    "partName": "Brake Pad Set Premium",
+    "tireName": "ACCELERA Pilot Sport 4S 1770894066138"
+  },
+  "partPriceUpdateCannedService": {
+    "cannedServiceName": "CannedServicePartUpdate-1771923704310-8049",
+    "partName": "PartCannedServiceUpdate 1771923704310-8049",
+    "laborName": "Oil Change Service 1770892034079-1364",
+    "tireName": "ACCELERA Pilot Sport 4S 1770894066138"
+  },
+  "tirePriceUpdateCannedService": {
+    "cannedServiceName": "CannedServiceTireUpdate-1771924250936-5606",
+    "partName": "Brake Pad Set Premium",
+    "laborName": "Oil Change Service 1770892034079-1364",
+    "tireName": "ACCELERA Sport CS TIRE-CS-1771924250936-5606"
+  },
+  "cannedServiceFromRO": {
+    "cannedServiceName": "Canned Service from RO-1772023295104-982",
+    "partName": "Brake Pad Set Premium",
+    "roNumber": "49090"
+  }
+}

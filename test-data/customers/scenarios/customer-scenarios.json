@@ -1,0 +1,22 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Valid Details",
+      "jsonKey": "regular",
+      "firstName": "John",
+      "lastName": "Doe",
+      "phone": "555-123-4567",
+      "email": "john.doe@test.com",
+      "creationType": "customerPage"
+    },
+    {
+      "scenario": "From Top Navigation",
+      "jsonKey": "topNav",
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "phone": "555-987-6543",
+      "email": "jane.smith@test.com",
+      "creationType": "topNav"
+    }
+  ]
+}

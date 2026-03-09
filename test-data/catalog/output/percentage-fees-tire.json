@@ -1,0 +1,27 @@
+{
+  "percentageFeeTireROLevelUpdate": {
+    "feeName": "Percentage Fee Tire Test 1771456849672-4964",
+    "feeType": "percentage",
+    "feeCostPercentage": 10,
+    "feePricePercentage": 15,
+    "associatedTire": "UAA Update Across App Test Tire 1770928333151",
+    "tirePrice": 3,
+    "tireQuantity": 1,
+    "totalTirePrice": 3,
+    "totalTireCost": 2,
+    "modalTotalFeeCost": 0.2,
+    "modalTotalFeePrice": 0.45,
+    "roFeePerUnitPrice": 0.45,
+    "roFeeQuantity": 1,
+    "roFeeAmount": 0.45,
+    "calculations": {
+      "totalTirePrice": "$3 × 1 = $3.00",
+      "totalTireCost": "Derived from fee cost: $0.2 / 10% = $2.00",
+      "modalFeeCost": "10% × $2.00 = $0.2",
+      "modalFeePrice": "15% × $3.00 = $0.45",
+      "roFeePerUnitPrice": "15% × $3 = $0.45",
+      "roFeeAmount": "$0.45 × 1 = $0.45"
+    },
+    "timestamp": "2026-02-18T23:22:02.537Z"
+  }
+}

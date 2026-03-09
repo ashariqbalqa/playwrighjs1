@@ -1,0 +1,21 @@
+{
+  "scenarios": [
+    {
+      "testName": "Update Discount from RO and Verify in Catalog",
+      "jsonKey": "discountUpdateAcrossApp",
+      "discountData": {
+        "discountName": "Update Across App Discount",
+        "percentageValue": "15",
+        "maxDiscount": "50",
+        "active": true,
+        "description": "Discount for testing update across application functionality",
+        "internalNotes": "This discount will be updated from RO and verified in catalog"
+      },
+      "roUpdates": {
+        "percentageValue": "20",
+        "maxDiscount": "75",
+        "description": "Updated description from RO modal"
+      }
+    }
+  ]
+}

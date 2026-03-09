@@ -1,0 +1,60 @@
+{
+  "scenarios": [
+    {
+      "scenario": "All Parameters - Active Part with Tax",
+      "jsonKey": "allParamsActiveTaxOn",
+      "partNumber": "COMP-FILTER",
+      "partName": "Complete Air Filter Assembly",
+      "brand": "K&N",
+      "cost": "85.00",
+      "price": "135.00",
+      "defaultQuantity": "1.00",
+      "taxable": true,
+      "active": true,
+      "description": "High-performance air filter assembly with complete mounting hardware. Includes filter element, housing, mounting brackets, and installation instructions. Designed for maximum airflow and filtration efficiency.",
+      "internalNotes": "Premium product line. Check compatibility with vehicle year and model before ordering. Requires special handling during installation."
+    },
+    {
+      "scenario": "All Parameters - Active Part without Tax",
+      "jsonKey": "allParamsActiveTaxOff",
+      "partNumber": "OIL-FILTER-PREM",
+      "partName": "Premium Oil Filter",
+      "brand": "Mobil 1",
+      "cost": "12.00",
+      "price": "22.00",
+      "defaultQuantity": "5.00",
+      "taxable": false,
+      "active": true,
+      "description": "Premium synthetic oil filter with advanced filtration technology. Captures 99% of contaminants while maintaining optimal oil flow. Extended service life up to 15,000 miles.",
+      "internalNotes": "Non-taxable service item. Popular item - maintain adequate stock levels. Bulk discount available for quantities over 50 units."
+    },
+    {
+      "scenario": "All Parameters - Inactive Part with Tax",
+      "jsonKey": "allParamsInactiveTaxOn",
+      "partNumber": "OLD-SPARK-PLUG",
+      "partName": "Deprecated Spark Plug Set",
+      "brand": "NGK",
+      "cost": "35.00",
+      "price": "55.00",
+      "defaultQuantity": "4.00",
+      "taxable": true,
+      "active": false,
+      "description": "Legacy spark plug set for older vehicle models. Replaced by newer iridium technology. Standard copper core construction with basic heat range.",
+      "internalNotes": "Discontinued item - only for older vehicles. Limited stock remaining. Refer customers to newer iridium plug alternatives."
+    },
+    {
+      "scenario": "All Parameters - Inactive Part without Tax",
+      "jsonKey": "allParamsInactiveTaxOff",
+      "partNumber": "OLD-CABIN-FILTER",
+      "partName": "Basic Cabin Air Filter",
+      "brand": "WIX",
+      "cost": "8.00",
+      "price": "15.00",
+      "defaultQuantity": "2.00",
+      "taxable": false,
+      "active": false,
+      "description": "Basic cabin air filter for older vehicle models. Standard particulate filtration without activated carbon layer.",
+      "internalNotes": "Service discontinued - replaced by premium carbon-activated filters. Remaining inventory for older vehicle servicing only."
+    }
+  ]
+}

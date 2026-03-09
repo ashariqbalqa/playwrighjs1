@@ -1,0 +1,46 @@
+{
+  "searchScenarios": [
+    {
+      "scenario": "Search Active Service Level Percentage Discount",
+      "jsonKey": "activeServiceLevelPercentageSearch",
+      "discountData": {
+        "discountName": "Search Active Service Level Percentage",
+        "percentageValue": "12",
+        "maxDiscount": "60",
+        "active": true,
+        "description": "Active service level percentage discount for search testing",
+        "internalNotes": "Search test - active discount",
+        "includeStartDate": true,
+        "includeEndDate": true
+      },
+      "expectedResult": "Should appear in results by default (active filter on)"
+    },
+    {
+      "scenario": "Search Inactive Service Level Percentage Discount",
+      "jsonKey": "inactiveServiceLevelPercentageSearch",
+      "discountData": {
+        "discountName": "Search Inactive Service Level Percentage",
+        "percentageValue": "8",
+        "maxDiscount": "40",
+        "active": false,
+        "description": "Inactive service level percentage discount for search testing",
+        "internalNotes": "Search test - inactive discount",
+        "includeStartDate": true,
+        "includeEndDate": true
+      },
+      "expectedResult": "Should not appear in results with active filter, should appear when active filter is unchecked"
+    },
+    {
+      "scenario": "Search Non-Existent Service Level Discount",
+      "jsonKey": "nonExistentServiceLevelDiscount",
+      "searchTerm": "NonExistent Service Level Discount XYZ123",
+      "expectedResult": "Should show 'No result match'"
+    },
+    {
+      "scenario": "Search Service Level Discount by Partial Name",
+      "jsonKey": "partialNameServiceLevelSearch",
+      "searchTerm": "Service Level Percentage",
+      "expectedResult": "Should return all service level percentage discounts matching partial name"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Part with Single Fee",
+      "testType": "singleFee",
+      "jsonKey": "partWithSingleFee",
+      "feeKey": "taxOn",
+      "partData": {
+        "partName": "Part with Single Fee",
+        "partNumber": "PART-FEE-SINGLE",
+        "brand": "ACDelco",
+        "cost": "50.00",
+        "price": "85.00",
+        "defaultQuantity": "1.00",
+        "taxable": true,
+        "description": "Part with single fee attached",
+        "internalNotes": "Test part with fees"
+      },
+      "expectedResult": "Part created successfully with calculated total price and cost"
+    },
+    {
+      "scenario": "Part with Multiple Fees",
+      "testType": "multipleFees",
+      "jsonKey": "partWithMultipleFees",
+      "feeKey1": "taxOff",
+      "feeKey2": "active",
+      "partData": {
+        "partName": "Part with Multiple Fees",
+        "partNumber": "PART-FEE-MULTI",
+        "brand": "Bosch",
+        "cost": "75.00",
+        "price": "120.00",
+        "defaultQuantity": "2.00",
+        "taxable": true,
+        "description": "Part with multiple fees attached",
+        "internalNotes": "Test multiple fees on part"
+      },
+      "expectedResult": "Part created successfully, ready for multiple fee attachment"
+    },
+    {
+      "scenario": "Delete Fee from Part",
+      "testType": "deleteFee",
+      "jsonKey": "partDeleteFee",
+      "feeKey": "passthroughOff",
+      "partData": {
+        "partName": "Part Delete Fee Test",
+        "partNumber": "PART-FEE-DELETE",
+        "brand": "Motorcraft",
+        "cost": "40.00",
+        "price": "70.00",
+        "defaultQuantity": "1.00",
+        "taxable": true,
+        "description": "Part for testing fee deletion"
+      },
+      "expectedResult": "Part created successfully for fee deletion workflow test"
+    },
+    {
+      "scenario": "Verify Part Fee Calculations",
+      "testType": "feeCalculations",
+      "jsonKey": "partFeeCalculation",
+      "feeKey": "passthroughOn",
+      "partData": {
+        "partName": "Part Fee Calculation",
+        "partNumber": "PART-FEE-CALC",
+        "brand": "NGK",
+        "cost": "65.00",
+        "price": "105.00",
+        "defaultQuantity": "4.00",
+        "taxable": true,
+        "description": "Part for testing fee calculations"
+      },
+      "expectedResult": "Part created with verified calculations, ready for fee addition and calculation verification"
+    }
+  ]
+}

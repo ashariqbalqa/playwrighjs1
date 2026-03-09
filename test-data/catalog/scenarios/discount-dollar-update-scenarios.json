@@ -1,0 +1,70 @@
+{
+  "baseDiscount": {
+    "discountName": "Dollar Discount Update Test",
+    "discountAmount": "15.00",
+    "active": true,
+    "description": "Original description for dollar discount update test",
+    "internalNotes": "Original internal notes for dollar discount"
+  },
+  "updateScenarios": [
+    {
+      "scenario": "Update Dollar Discount Name",
+      "testType": "name",
+      "jsonKey": "dollarDiscountNameUpdate",
+      "updates": {
+        "nameSuffix": " - Updated"
+      },
+      "expectedResult": "Dollar discount name should be updated and persisted"
+    },
+    {
+      "scenario": "Update Dollar Amount",
+      "testType": "dollarAmount",
+      "jsonKey": "dollarDiscountAmountUpdate",
+      "updates": {
+        "discountAmount": "25.00"
+      },
+      "expectedResult": "Dollar amount should update from $15.00 to $25.00"
+    },
+    {
+      "scenario": "Update Description and Notes",
+      "testType": "descriptionNotes",
+      "jsonKey": "dollarDiscountDescNotesUpdate",
+      "updates": {
+        "description": "Updated description for dollar discount",
+        "internalNotes": "Updated internal notes for dollar discount"
+      },
+      "expectedResult": "Description and internal notes should update correctly"
+    },
+    {
+      "scenario": "Toggle Active Status",
+      "testType": "activeStatus",
+      "jsonKey": "dollarDiscountActiveToggleUpdate",
+      "updates": {
+        "active": false
+      },
+      "expectedResult": "Dollar discount should change from active to inactive"
+    },
+    {
+      "scenario": "Update Dates",
+      "testType": "dates",
+      "jsonKey": "dollarDiscountDatesUpdate",
+      "updates": {
+        "updateDates": true
+      },
+      "expectedResult": "Start and end dates should be updated to new values"
+    },
+    {
+      "scenario": "Update All Fields",
+      "testType": "allFields",
+      "jsonKey": "dollarDiscountAllFieldsUpdate",
+      "updates": {
+        "discountAmount": "50.00",
+        "description": "Fully updated dollar discount description",
+        "internalNotes": "Fully updated dollar discount internal notes",
+        "active": true,
+        "updateDates": true
+      },
+      "expectedResult": "All fields should update and persist correctly"
+    }
+  ]
+}

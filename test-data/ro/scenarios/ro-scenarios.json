@@ -1,0 +1,10 @@
+{
+  "baseRO": {
+    "scenario": "Base RO Creation with Browse Service",
+    "jsonKey": "ro",
+    "description": "Creates a base RO with customer, vehicle, and service added from Browse modal",
+    "serviceName": "0w20 Oil & Filter Service",
+    "serviceIndex": 0,
+    "notes": "This is the base RO test that creates RO and adds first service from Browse. RO tab remains open for further operations."
+  }
+}

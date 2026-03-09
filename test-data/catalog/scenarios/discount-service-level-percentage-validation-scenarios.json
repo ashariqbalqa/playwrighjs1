@@ -1,0 +1,52 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Missing Required Field - Discount Name",
+      "testType": "missingDiscountName",
+      "jsonKey": "serviceLevelPercentageValidationMissingName",
+      "discountData": {
+        "discountName": "",
+        "percentageValue": "10",
+        "maxDiscount": "50",
+        "active": true,
+        "description": "Test validation for missing discount name",
+        "internalNotes": "Validation test",
+        "includeStartDate": true,
+        "includeEndDate": true
+      },
+      "expectedError": "required|name"
+    },
+    {
+      "scenario": "Missing Required Field - Percentage Value",
+      "testType": "missingPercentageValue",
+      "jsonKey": "serviceLevelPercentageValidationMissingPercentage",
+      "discountData": {
+        "discountName": "Validation Test Missing Percentage",
+        "percentageValue": "",
+        "maxDiscount": "50",
+        "active": true,
+        "description": "Test validation for missing percentage value",
+        "internalNotes": "Validation test",
+        "includeStartDate": true,
+        "includeEndDate": true
+      },
+      "expectedError": "required|percentage"
+    },
+    {
+      "scenario": "Missing Required Field - Max Discount",
+      "testType": "missingMaxDiscount",
+      "jsonKey": "serviceLevelPercentageValidationMissingMaxDiscount",
+      "discountData": {
+        "discountName": "Validation Test Missing Max Discount",
+        "percentageValue": "10",
+        "maxDiscount": "",
+        "active": true,
+        "description": "Test validation for missing max discount",
+        "internalNotes": "Validation test",
+        "includeStartDate": true,
+        "includeEndDate": true
+      },
+      "expectedError": "required|max"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scenarios": [
+    {
+      "testType": "laborROLevelUpdate",
+      "jsonKey": "laborROLevelUpdate",
+      "laborData": {
+        "laborName": "RO Level Update Test Labor",
+        "billableHours": "3",
+        "laborRate": "first",
+        "laborRateValue": 60.00,
+        "estimatedHours": "2.5",
+        "costRate": "35",
+        "description": "Labor for testing RO level updates"
+      },
+      "roUpdates": {
+        "newBillableHours": "2",
+        "newQuantity": "2"
+      }
+    }
+  ]
+}

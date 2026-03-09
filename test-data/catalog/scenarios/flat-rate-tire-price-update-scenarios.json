@@ -1,0 +1,33 @@
+{
+  "scenarios": [
+    {
+      "testType": "validateUpdatedTirePriceInFlatRate",
+      "jsonKey": "tirePriceUpdateFlatRate",
+      "description": "Create tire and flat rate, update tire pricing matrix, and verify changes reflect in flat rate",
+      "prerequisiteItems": {
+        "labor": "taxOn",
+        "part": "taxOn",
+        "fee": "taxOn"
+      },
+      "initialTireData": {
+        "partNumber": "TIRE-TEST-001",
+        "brand": "ACCELERA",
+        "model": "Pilot Sport",
+        "size": "225/45R17",
+        "cost": "80",
+        "price": "120",
+        "quantity": "4",
+        "description": "Initial tire for price update test"
+      },
+      "flatRateData": {
+        "amount": "500",
+        "description": "Flat rate for tire price validation test",
+        "enableDescriptionDisplay": true,
+        "enableQuantityDisplay": true
+      },
+      "tireUpdates": {
+        "note": "Only update pricing matrix, capture auto-calculated cost/price"
+      }
+    }
+  ]
+}

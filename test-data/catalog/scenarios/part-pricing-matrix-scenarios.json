@@ -1,0 +1,28 @@
+{
+  "scenarios": [
+    {
+      "testType": "pricingMatrix",
+      "jsonKey": "partPricingMatrix",
+      "partData": {
+        "partName": "Part Pricing Matrix Test",
+        "partNumber": "PM-PART",
+        "cost": "10",
+        "defaultQty": "1",
+        "description": "Test part with pricing matrix",
+        "internalNotes": "Pricing matrix calculation test"
+      },
+      "pricingMatrix1": {
+        "name": "high-low",
+        "expectedPrice": "14.00",
+        "markup": 40,
+        "costRange": "0-100"
+      },
+      "pricingMatrix2": {
+        "name": "Price_Matrix_2",
+        "expectedPrice": "12.00",
+        "markup": 20,
+        "costRange": "0-100"
+      }
+    }
+  ]
+}

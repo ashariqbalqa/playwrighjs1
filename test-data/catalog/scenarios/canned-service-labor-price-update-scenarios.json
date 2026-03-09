@@ -1,0 +1,27 @@
+{
+  "scenarios": [
+    {
+      "testType": "validateUpdatedLaborPriceInCannedService",
+      "jsonKey": "laborPriceUpdateCannedService",
+      "description": "Create labor and canned service, update labor pricing, and verify changes reflect in canned service",
+      "prerequisiteItems": {
+        "part": "taxOn",
+        "tire": "taxOn"
+      },
+      "initialLaborData": {
+        "billableHours": "2",
+        "laborRate": "first",
+        "estimatedHours": "1.5",
+        "costRate": "40",
+        "description": "Initial labor for canned service price update test"
+      },
+      "cannedServiceData": {
+        "serviceName": "CannedServiceLaborUpdate"
+      },
+      "laborUpdates": {
+        "billableHours": "3",
+        "estimatedHours": "2.5"
+      }
+    }
+  ]
+}

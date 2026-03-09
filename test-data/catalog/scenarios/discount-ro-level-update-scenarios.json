@@ -1,0 +1,15 @@
+{
+  "scenarios": [
+    {
+      "testType": "discountROLevelUpdate",
+      "jsonKey": "discountROLevelUpdate",
+      "discountData": {
+        "discountName": "RO Level Update Test Discount",
+        "percentageValue": "10",
+        "maxDiscount": "100",
+        "active": true,
+        "description": "Percentage discount for testing RO level updates"
+      }
+    }
+  ]
+}

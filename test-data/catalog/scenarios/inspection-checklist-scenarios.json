@@ -1,0 +1,14 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Create Inspection Checklist",
+      "testType": "createChecklist",
+      "jsonKey": "regressionInspectionChecklist",
+      "checklistData": {
+        "title": "InspectionList",
+        "category": "Test Category"
+      },
+      "expectedResult": "Inspection checklist created successfully"
+    }
+  ]
+}

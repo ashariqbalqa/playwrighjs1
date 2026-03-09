@@ -1,0 +1,32 @@
+{
+  "scenarios": [
+    {
+      "testType": "pricingMatrix",
+      "jsonKey": "tirePricingMatrix",
+      "tireData": {
+        "partNumber": "PM-TIRE",
+        "brand": "ACCELERA",
+        "model": "Tire Pricing Matrix Test",
+        "width": "225",
+        "aspectRatio": "45",
+        "rimDiameter": "17",
+        "cost": "8",
+        "defaultQuantity": "3",
+        "description": "Test tire with pricing matrix",
+        "internalNotes": "Pricing matrix calculation test"
+      },
+      "pricingMatrix1": {
+        "name": "high-low",
+        "expectedPrice": "11.20",
+        "markup": 40,
+        "costRange": "0-100"
+      },
+      "pricingMatrix2": {
+        "name": "Price_Matrix_2",
+        "expectedPrice": "9.60",
+        "markup": 20,
+        "costRange": "0-100"
+      }
+    }
+  ]
+}

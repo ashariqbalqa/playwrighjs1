@@ -1,0 +1,37 @@
+{
+  "scenarios": [
+    {
+      "testType": "discountDollarROLevelActive",
+      "jsonKey": "discountDollarROLevelActive",
+      "discountData": {
+        "discountName": "RO Level Discount Dollar Active",
+        "discountAmount": "15.00",
+        "active": true,
+        "description": "Active fixed dollar discount for RO level with $15 discount",
+        "internalNotes": "Active dollar discount - applies automatically when conditions are met"
+      }
+    },
+    {
+      "testType": "discountDollarROLevelInactive",
+      "jsonKey": "discountDollarROLevelInactive",
+      "discountData": {
+        "discountName": "RO Level Discount Dollar Inactive",
+        "discountAmount": "20.00",
+        "active": false,
+        "description": "Inactive fixed dollar discount for RO level - temporarily disabled for testing",
+        "internalNotes": "Inactive dollar discount - will not apply until reactivated"
+      }
+    },
+    {
+      "testType": "discountDollarROLevelHighValue",
+      "jsonKey": "discountDollarROLevelHighValue",
+      "discountData": {
+        "discountName": "RO Level Discount Dollar High Value",
+        "discountAmount": "25.00",
+        "active": true,
+        "description": "High value fixed dollar discount for RO level",
+        "internalNotes": "Premium dollar discount for high-value customers"
+      }
+    }
+  ]
+}

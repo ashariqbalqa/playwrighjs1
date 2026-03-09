@@ -1,0 +1,19 @@
+{
+  "scenarios": [
+    {
+      "testName": "Update Dollar Discount from RO and Verify in Catalog",
+      "jsonKey": "discountDollarUpdateAcrossApp",
+      "discountData": {
+        "discountName": "Dollar Discount Update Across App Test",
+        "discountAmount": "15.00",
+        "active": true,
+        "description": "Dollar discount for testing update across application functionality",
+        "internalNotes": "This dollar discount will be updated from RO and verified in catalog"
+      },
+      "roUpdates": {
+        "discountAmount": "30.00",
+        "description": "Updated dollar discount description from RO modal"
+      }
+    }
+  ]
+}

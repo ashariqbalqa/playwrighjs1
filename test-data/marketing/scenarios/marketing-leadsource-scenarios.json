@@ -1,0 +1,14 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Lead Source - Basic",
+      "jsonKey": "leadSourceBasic",
+      "showOnAppointment": false
+    },
+    {
+      "scenario": "Lead Source - Show on Appointment Form",
+      "jsonKey": "leadSourceWithAppointmentForm",
+      "showOnAppointment": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "gmailValidation": {
+    "roNumber": "47512",
+    "customer": "JaneSmith_1770713626442",
+    "emailChecks": [
+      {
+        "campaign": "Send Estimate",
+        "found": false
+      },
+      {
+        "campaign": "RO Invoiced",
+        "found": false
+      },
+      {
+        "campaign": "RO Full Paid",
+        "found": false
+      }
+    ],
+    "totalEmailsFound": 0,
+    "timestamp": 1770729285614
+  }
+}

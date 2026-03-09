@@ -1,0 +1,35 @@
+{
+  "searchScenarios": [
+    {
+      "scenario": "Inactive Discount Search",
+      "jsonKey": "inactiveDiscountSearch",
+      "discountData": {
+        "discountName": "Inactive Discount Search",
+        "percentageValue": "8",
+        "maxDiscount": "20",
+        "active": false,
+        "description": "Test inactive discount for search functionality",
+        "internalNotes": "Regression test - search inactive discount"
+      },
+      "expectedResult": "Should not appear in results with active filter, should appear when active filter is unchecked"
+    },
+    {
+      "scenario": "Active Discount Search",
+      "jsonKey": "activeDiscountSearch",
+      "discountData": {
+        "discountName": "Active Discount Search",
+        "percentageValue": "12",
+        "maxDiscount": "30",
+        "active": true,
+        "description": "Test active discount for search"
+      },
+      "expectedResult": "Should appear in results by default (active filter on)"
+    },
+    {
+      "scenario": "Non-Existent Discount",
+      "jsonKey": "nonExistentDiscount",
+      "searchTerm": "NonExistent Discount",
+      "expectedResult": "Should show 'No result match'"
+    }
+  ]
+}

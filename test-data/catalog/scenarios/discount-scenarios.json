@@ -1,0 +1,22 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Dollar Value Discount",
+      "jsonKey": "dollarDiscount",
+      "discountAmount": "10.00",
+      "discountDescription": "Fixed dollar discount for repair orders",
+      "internalNotes": "Standard discount for loyal customers",
+      "includeStartDate": true,
+      "includeEndDate": true
+    },
+    {
+      "scenario": "Higher Value Discount",
+      "jsonKey": "higherDiscount",
+      "discountAmount": "25.00",
+      "discountDescription": "Higher value discount for promotional campaigns",
+      "internalNotes": "Use for special promotions only",
+      "includeStartDate": true,
+      "includeEndDate": true
+    }
+  ]
+}

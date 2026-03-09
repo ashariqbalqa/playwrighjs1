@@ -1,0 +1,43 @@
+{
+  "searchScenarios": [
+    {
+      "scenario": "Inactive Fee Search",
+      "jsonKey": "inactiveFeeSearch",
+      "feeData": {
+        "feeName": "Inactive Fee Search",
+        "feeType": "fixed",
+        "cost": "10.00",
+        "price": "15.00",
+        "defaultQuantity": "1.00",
+        "taxable": true,
+        "passthrough": false,
+        "active": false,
+        "description": "Test inactive fee for search functionality",
+        "internalNotes": "Regression test - search inactive fee"
+      },
+      "expectedResult": "Should not appear in results with active filter, should appear when active filter is unchecked"
+    },
+    {
+      "scenario": "Active Fee Search",
+      "jsonKey": "activeFeeSearch",
+      "feeData": {
+        "feeName": "Active Fee Search",
+        "feeType": "fixed",
+        "cost": "8.00",
+        "price": "12.00",
+        "defaultQuantity": "1.00",
+        "taxable": false,
+        "passthrough": false,
+        "active": true,
+        "description": "Test active fee for search"
+      },
+      "expectedResult": "Should appear in results by default (active filter on)"
+    },
+    {
+      "scenario": "Non-Existent Fee",
+      "jsonKey": "nonExistentFee",
+      "searchTerm": "NonExistent Fee",
+      "expectedResult": "Should show 'No result match'"
+    }
+  ]
+}

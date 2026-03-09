@@ -1,0 +1,22 @@
+{
+  "scenarios": [
+    {
+      "testType": "partDescriptionRO",
+      "jsonKey": "partDescriptionRO",
+      "partData": {
+        "partName": "Part Description RO Test",
+        "partNumber": "DESC-RO",
+        "cost": "25",
+        "price": "35",
+        "defaultQty": "1",
+        "description": "This is a test part description that should appear in the RO",
+        "internalNotes": "Internal notes for RO description validation"
+      },
+      "vehicleData": {
+        "year": "1985",
+        "make": "BMW",
+        "model": "318i Base"
+      }
+    }
+  ]
+}

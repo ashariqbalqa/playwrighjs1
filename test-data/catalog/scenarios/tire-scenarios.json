@@ -1,0 +1,34 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Tax On",
+      "jsonKey": "taxOn",
+      "brand": "ACCELERA",
+      "model": "Pilot Sport 4S",
+      "width": "225",
+      "aspectRatio": "45",
+      "rimDiameter": "17",
+      "cost": "125.00",
+      "price": "175.00",
+      "defaultQuantity": "4",
+      "taxable": true,
+      "description": "High-performance summer tire with excellent grip and handling",
+      "internalNotes": "Premium tire - Stock item with tax"
+    },
+    {
+      "scenario": "Tax Off",
+      "jsonKey": "taxOff",
+      "brand": "ACCELERA",
+      "model": "Eagle Sport",
+      "width": "205",
+      "aspectRatio": "55",
+      "rimDiameter": "16",
+      "cost": "85.00",
+      "price": "120.00",
+      "defaultQuantity": "4",
+      "taxable": false,
+      "description": "All-season tire for reliable performance",
+      "internalNotes": "Non-taxable item - Check inventory"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "playwrightproject",
+  "version": "1.0.0",
+  "description": "Playwright QA Automation Project - JavaScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "test:trace": "playwright test --trace on",
+    "test:smoke:customer": "cross-env ENV=prod2 playwright test tests/customers/SmokeCustomerCreate.spec.js",
+    "test:smoke:customer:headed": "cross-env ENV=prod2 playwright test tests/customers/SmokeCustomerCreate.spec.js --headed",
+    "test:smoke:customer:debug": "cross-env ENV=prod2 playwright test tests/customers/SmokeCustomerCreate.spec.js --headed --debug",
+    "test:smoke:suite": "pwsh -File NaqeebRDTP.ps1"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.3.0",
+    "@playwright/test": "^1.40.0",
+    "allure-commandline": "^2.36.0",
+    "allure-playwright": "^3.4.5",
+    "cross-env": "^10.1.0",
+    "dotenv": "^16.6.1"
+  },
+  "dependencies": {
+    "@google-cloud/local-auth": "^3.0.1",
+    "axios": "^1.6.0",
+    "googleapis": "^171.4.0",
+    "xml2js": "^0.6.2"
+  }
+}

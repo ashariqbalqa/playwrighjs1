@@ -1,0 +1,20 @@
+{
+  "scenarios": [
+    {
+      "testType": "partROLevelUpdate",
+      "jsonKey": "partROLevelUpdate",
+      "partData": {
+        "partName": "RO Level Update Test Part",
+        "partNumber": "RO-UPD",
+        "cost": "10",
+        "price": "20",
+        "defaultQty": "1",
+        "description": "Part for testing RO level price and quantity updates"
+      },
+      "roUpdates": {
+        "newPrice": "14",
+        "newQuantity": "2"
+      }
+    }
+  ]
+}

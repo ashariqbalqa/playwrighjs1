@@ -1,0 +1,21 @@
+{
+  "scenarios": [
+    {
+      "testType": "saveFlatRateAsCannedService",
+      "jsonKey": "cannedServiceFlatRate",
+      "prerequisiteItems": {
+        "labor": "taxOn",
+        "part": "taxOn",
+        "tire": "taxOn",
+        "fee": "taxOn"
+      },
+      "flatRateData": {
+        "amount": "600",
+        "description": "Flat rate for canned service test",
+        "enableDescriptionDisplay": true,
+        "enableQuantityDisplay": true
+      },
+      "description": "Create a flat rate, save it as a canned service from RO, and add it back to verify functionality"
+    }
+  ]
+}

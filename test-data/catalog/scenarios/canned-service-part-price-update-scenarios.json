@@ -1,0 +1,24 @@
+{
+  "scenarios": [
+    {
+      "testType": "validateUpdatedPartPriceInCannedService",
+      "jsonKey": "partPriceUpdateCannedService",
+      "description": "Create part and canned service, update part pricing matrix, and verify changes reflect in canned service",
+      "prerequisiteItems": {
+        "labor": "taxOn",
+        "tire": "taxOn"
+      },
+      "initialPartData": {
+        "partNumber": "PART-CS-UPDATE",
+        "manufacturer": "Test Manufacturer",
+        "price": "50",
+        "cost": "30",
+        "quantity": "10",
+        "description": "Initial part for canned service price update test"
+      },
+      "cannedServiceData": {
+        "serviceName": "CannedServicePartUpdate"
+      }
+    }
+  ]
+}

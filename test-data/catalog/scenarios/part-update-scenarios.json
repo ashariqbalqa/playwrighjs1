@@ -1,0 +1,50 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Base Part for Updates",
+      "jsonKey": "partForUpdate",
+      "partData": {
+        "partNumber": "UPDATE-TEST",
+        "partName": "Part Update Test",
+        "brand": "Original Brand",
+        "cost": "100.00",
+        "price": "150.00",
+        "defaultQuantity": "2.00",
+        "taxable": true,
+        "description": "Original part for update testing",
+        "internalNotes": "Will be updated in subsequent tests"
+      }
+    },
+    {
+      "scenario": "Update Part Name",
+      "jsonKey": "partNameUpdate",
+      "updateFields": {
+        "partName": " - Updated"
+      },
+      "description": "Append text to part name"
+    },
+    {
+      "scenario": "Update Part Pricing",
+      "jsonKey": "partPricingUpdate",
+      "updateFields": {
+        "cost": "120.00",
+        "price": "180.00"
+      },
+      "description": "Update cost and price values"
+    },
+    {
+      "scenario": "Update Part Description",
+      "jsonKey": "partDescriptionUpdate",
+      "updateFields": {
+        "description": "Updated description with detailed information about the part specifications and usage",
+        "internalNotes": "Updated internal notes for warehouse staff"
+      },
+      "description": "Update description and internal notes"
+    },
+    {
+      "scenario": "Verify Updates Persistence",
+      "jsonKey": "partAfterUpdates",
+      "description": "Navigate away and back to verify updates are saved"
+    }
+  ]
+}

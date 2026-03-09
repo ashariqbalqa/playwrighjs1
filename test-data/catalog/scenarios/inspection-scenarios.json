@@ -1,0 +1,20 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Create Inspection with Category and Notes",
+      "testType": "createInspection",
+      "jsonKey": "regressionInspection",
+      "inspectionData": {
+        "itemName": "Inspection Item",
+        "category": "Test Category",
+        "note": "test item",
+        "checkboxes": {
+          "checkbox1": true,
+          "checkbox2": true,
+          "checkbox3": true
+        }
+      },
+      "expectedResult": "Inspection item created successfully with category and notes"
+    }
+  ]
+}

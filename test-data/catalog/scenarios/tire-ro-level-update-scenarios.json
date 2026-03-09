@@ -1,0 +1,24 @@
+{
+  "scenarios": [
+    {
+      "testType": "tireROLevelUpdate",
+      "jsonKey": "tireROLevelUpdate",
+      "tireData": {
+        "brand": "ACCELERA",
+        "model": "RO Level Update Test Tire",
+        "width": "225",
+        "aspectRatio": "45",
+        "rimDiameter": "17",
+        "cost": "100",
+        "price": "150",
+        "defaultQuantity": "1",
+        "description": "Tire for testing RO level price and quantity updates",
+        "internalNotes": "Test tire for RO level data update verification"
+      },
+      "roUpdates": {
+        "newPrice": "14",
+        "newQuantity": "2"
+      }
+    }
+  ]
+}

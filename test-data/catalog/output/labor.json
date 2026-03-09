@@ -1,0 +1,30 @@
+{
+  "laborROLevelUpdate": {
+    "laborName": "RO Level Update Test Labor 1772026512851-8934",
+    "laborRate": 60,
+    "initialBillableHours": 3,
+    "initialAmount": 180,
+    "updatedBillableHours": 2,
+    "finalAmount": 120,
+    "billableHoursUpdateVerified": true,
+    "amountCalculationsCorrect": true,
+    "timestamp": "2026-02-25T13:36:04.437Z"
+  },
+  "laborUpdateAcrossApp": {
+    "laborName": "Update Across App Test Labor 1770840831294-1615",
+    "initialBillableHours": "3",
+    "initialEstimatedHours": "2.5",
+    "initialCostRate": "35",
+    "initialDesc": "Initial labor description",
+    "updatedBillableHours": "1.00",
+    "updatedEstimatedHours": "1.00",
+    "updatedCostRate": "$25.00",
+    "updatedDesc": "desc updated",
+    "catalogBillableHours": "1.00",
+    "catalogEstimatedHours": "1.00",
+    "catalogCostRate": "$25.00",
+    "catalogDesc": "desc updated",
+    "updatePropagated": true,
+    "timestamp": "2026-02-11T20:15:12.373Z"
+  }
+}

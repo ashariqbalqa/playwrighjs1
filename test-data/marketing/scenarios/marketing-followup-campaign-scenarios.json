@@ -1,0 +1,55 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Send Estimate Event - Email Follow-up Campaign",
+      "jsonKey": "followupSendEstimate",
+      "customerType": "both",
+      "contact": "all",
+      "event": "sendEstimate",
+      "sendAfterDays": 1,
+      "authorizationStatus": "pending",
+      "type": "email",
+      "templateKey": "followupEmailSendEstimate"
+    },
+    {
+      "scenario": "RO Invoiced Event - Email Follow-up Campaign",
+      "jsonKey": "followupROInvoiced",
+      "customerType": "both",
+      "contact": "all",
+      "event": "roInvoiced",
+      "sendAfterDays": 3,
+      "type": "email",
+      "templateKey": "followupEmailROInvoiced"
+    },
+    {
+      "scenario": "RO Full Paid Event - Email Follow-up Campaign",
+      "jsonKey": "followupROFullPaid",
+      "customerType": "both",
+      "contact": "all",
+      "event": "roFullPaid",
+      "sendAfterDays": 7,
+      "type": "email",
+      "templateKey": "followupEmailROFullPaid"
+    },
+    {
+      "scenario": "Customer Created Event - Email Follow-up Campaign",
+      "jsonKey": "followupCustomerCreated",
+      "customerType": "both",
+      "contact": "all",
+      "event": "customerCreated",
+      "sendAfterDays": 1,
+      "type": "email",
+      "templateKey": "followupEmailCustomerCreated"
+    },
+    {
+      "scenario": "Vehicle Created Event - SMS Follow-up Campaign",
+      "jsonKey": "followupVehicleCreated",
+      "customerType": "both",
+      "contact": "all",
+      "event": "vehicleCreated",
+      "sendAfterDays": 1,
+      "type": "sms",
+      "templateKey": "followupSMSVehicleCreated"
+    }
+  ]
+}

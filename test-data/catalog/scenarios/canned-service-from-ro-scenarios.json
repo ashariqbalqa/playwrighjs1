@@ -1,0 +1,17 @@
+{
+  "scenarios": [
+    {
+      "testType": "createCannedServiceFromRO",
+      "jsonKey": "cannedServiceFromRO",
+      "description": "Create a canned service from RO search",
+      "prerequisiteItems": {
+        "customer": "topNav",
+        "vehicle": "topNav",
+        "part": "taxOn"
+      },
+      "cannedService": {
+        "serviceName": "Canned Service from RO"
+      }
+    }
+  ]
+}

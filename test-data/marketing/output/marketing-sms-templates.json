@@ -1,0 +1,52 @@
+{
+  "followupSMSSendEstimate": {
+    "title": "SMSTemplate_followupSMSSendEstimate_1770731264947_990735",
+    "templateType": "SMS",
+    "campaignType": "Follow-up",
+    "followupEvent": "Send estimate",
+    "campaignText": "Hi {{First name}}, your estimate for {{Vehicle YMM}} is ready! RO {{RO #}} - {{Shop Name}}. Contact us: {{Contact Number}}",
+    "useCustomerTags": true,
+    "useShopTags": true,
+    "useEventTags": true
+  },
+  "followupSMSROInvoiced": {
+    "title": "SMSTemplate_followupSMSROInvoiced_1770731264947_892439",
+    "templateType": "SMS",
+    "campaignType": "Follow-up",
+    "followupEvent": "RO invoiced",
+    "campaignText": "Hi {{First name}} {{Last name}}, RO {{RO #}} for {{Vehicle YMM}} has been invoiced on {{RO invoice date}}. Thank you! - {{Shop Name}}",
+    "useCustomerTags": true,
+    "useShopTags": true,
+    "useEventTags": true
+  },
+  "followupSMSROFullPaid": {
+    "title": "SMSTemplate_followupSMSROFullPaid_1770731264947_566990",
+    "templateType": "SMS",
+    "campaignType": "Follow-up",
+    "followupEvent": "RO full paid",
+    "campaignText": "Thank you {{First name}}! Payment for RO {{RO name}} is complete. We appreciate your business! - {{Shop Name}} {{Contact Number}}",
+    "useCustomerTags": true,
+    "useShopTags": true,
+    "useEventTags": true
+  },
+  "followupSMSCustomerCreated": {
+    "title": "SMSTemplate_followupSMSCustomerCreated_1770731264947_122113",
+    "templateType": "SMS",
+    "campaignType": "Follow-up",
+    "followupEvent": "Customer created",
+    "campaignText": "Welcome {{First name}}! Thanks for choosing {{Shop Name}}. Created on {{Customer creation date}}. Call us: {{Contact Number}}",
+    "useCustomerTags": true,
+    "useShopTags": true,
+    "useEventTags": true
+  },
+  "followupSMSVehicleCreated": {
+    "title": "SMSTemplate_followupSMSVehicleCreated_1770731264947_279358",
+    "templateType": "SMS",
+    "campaignType": "Follow-up",
+    "followupEvent": "Vehicle created",
+    "campaignText": "Hi {{First name}}, we added {{Vehicle YMM}} to your profile on {{Vehicle creation date}}. {{Shop Name}} - {{Shop Email}}",
+    "useCustomerTags": true,
+    "useShopTags": true,
+    "useEventTags": true
+  }
+}

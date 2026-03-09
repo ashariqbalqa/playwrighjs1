@@ -1,0 +1,40 @@
+{
+  "searchScenarios": [
+    {
+      "scenario": "Inactive Part Search",
+      "jsonKey": "inactivePartSearch",
+      "partData": {
+        "partNumber": "INACTIVE-PART",
+        "partName": "Inactive Part Search",
+        "brand": "Test Brand",
+        "cost": "30.00",
+        "price": "50.00",
+        "defaultQuantity": "1.00",
+        "taxable": true,
+        "active": false,
+        "description": "This part is inactive for search testing",
+        "internalNotes": "Inactive part for filter testing"
+      }
+    },
+    {
+      "scenario": "Active Part Search",
+      "jsonKey": "activePartSearch",
+      "partData": {
+        "partNumber": "ACTIVE-PART",
+        "partName": "Active Part Search",
+        "brand": "Test Brand",
+        "cost": "40.00",
+        "price": "65.00",
+        "defaultQuantity": "1.00",
+        "taxable": true,
+        "active": true,
+        "description": "This part is active for search testing",
+        "internalNotes": "Active part for search testing"
+      }
+    },
+    {
+      "scenario": "Non-Existent Part",
+      "searchTerm": "NonExistentPart"
+    }
+  ]
+}

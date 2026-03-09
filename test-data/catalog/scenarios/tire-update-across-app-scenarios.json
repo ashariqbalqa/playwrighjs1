@@ -1,0 +1,26 @@
+{
+  "scenarios": [
+    {
+      "testType": "tireUpdateAcrossApp",
+      "jsonKey": "tireUpdateAcrossApp",
+      "tireData": {
+        "brand": "ACCELERA",
+        "model": "Update Across App Test Tire",
+        "width": "225",
+        "aspectRatio": "45",
+        "rimDiameter": "17",
+        "cost": "100",
+        "price": "150",
+        "defaultQuantity": "4",
+        "description": "Initial tire description",
+        "internalNotes": "Internal notes for update across app test"
+      },
+      "roUpdates": {
+        "cost": "2",
+        "price": "3",
+        "defaultQuantity": "1",
+        "description": "desc updated"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "searchScenarios": [
+    {
+      "scenario": "Inactive Labor Search",
+      "jsonKey": "inactiveLaborSearch",
+      "laborData": {
+        "laborName": "Inactive Labor Search",
+        "billableHours": "5",
+        "laborRate": "first",
+        "laborRateValue": 50,
+        "estimatedHours": "4",
+        "costRate": "30",
+        "taxable": true,
+        "description": "Test inactive labor for search functionality",
+        "internalNotes": "Regression test - search inactive labor",
+        "active": false
+      },
+      "expectedResult": "Should not appear in results with active filter, should appear when active filter is unchecked"
+    },
+    {
+      "scenario": "Active Labor Search",
+      "jsonKey": "activeLaborSearch",
+      "laborData": {
+        "laborName": "Active Labor Search",
+        "billableHours": "3",
+        "laborRate": "first",
+        "laborRateValue": 50,
+        "estimatedHours": "2.5",
+        "costRate": "25",
+        "taxable": true,
+        "description": "Test active labor for search",
+        "active": true
+      },
+      "expectedResult": "Should appear in results by default (active filter on)"
+    },
+    {
+      "scenario": "Non-Existent Labor",
+      "jsonKey": "nonExistentLabor",
+      "searchTerm": "NonExistent Labor",
+      "expectedResult": "Should show 'No result match'"
+    }
+  ]
+}

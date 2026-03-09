@@ -1,0 +1,22 @@
+{
+  "scenarios": [
+    {
+      "testType": "partUpdateAcrossApp",
+      "jsonKey": "partUpdateAcrossApp",
+      "partData": {
+        "partName": "Update Across App Test Part",
+        "partNumber": "UAA",
+        "cost": "10",
+        "price": "20",
+        "defaultQty": "1",
+        "description": "Initial part description"
+      },
+      "roUpdates": {
+        "cost": "1",
+        "price": "1",
+        "defaultQty": "1",
+        "description": "desc updated"
+      }
+    }
+  ]
+}

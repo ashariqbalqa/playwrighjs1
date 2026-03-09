@@ -1,0 +1,28 @@
+{
+  "scenarios": [
+    {
+      "testType": "discountPercentageROLevelActive",
+      "jsonKey": "discountPercentageROLevelActive",
+      "discountData": {
+        "discountName": "RO Level Discount Percentage Active",
+        "percentageValue": "5",
+        "maxDiscount": "10",
+        "active": true,
+        "description": "Active percentage discount for RO level with 5% discount and $10 maximum cap",
+        "internalNotes": "Active discount - applies automatically when conditions are met"
+      }
+    },
+    {
+      "testType": "discountPercentageROLevelInactive",
+      "jsonKey": "discountPercentageROLevelInactive",
+      "discountData": {
+        "discountName": "RO Level Discount Percentage Inactive",
+        "percentageValue": "3",
+        "maxDiscount": "5",
+        "active": false,
+        "description": "Inactive percentage discount for RO level - temporarily disabled for testing",
+        "internalNotes": "Inactive discount - will not apply until reactivated"
+      }
+    }
+  ]
+}

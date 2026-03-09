@@ -1,0 +1,111 @@
+{
+  "baseFee": {
+    "feeName": "Fee Update Test",
+    "feeType": "fixed",
+    "cost": "10.00",
+    "price": "15.00",
+    "defaultQuantity": "1.00",
+    "taxable": true,
+    "passthrough": false,
+    "active": true,
+    "description": "Original description for update test",
+    "internalNotes": "Original internal notes"
+  },
+  "updateScenarios": [
+    {
+      "scenario": "Update Fee Name",
+      "testType": "name",
+      "jsonKey": "feeNameUpdate",
+      "updates": {
+        "nameSuffix": " - Updated"
+      },
+      "expectedResult": "Fee name should be updated and persisted"
+    },
+    {
+      "scenario": "Update Cost and Price",
+      "testType": "costPrice",
+      "jsonKey": "feeCostPriceUpdate",
+      "updates": {
+        "cost": "12.00",
+        "price": "18.00"
+      },
+      "expectedResult": "Cost should update from $10 to $12, Price from $15 to $18"
+    },
+    {
+      "scenario": "Update Default Quantity",
+      "testType": "quantity",
+      "jsonKey": "feeQuantityUpdate",
+      "updates": {
+        "defaultQuantity": "2.00"
+      },
+      "expectedResult": "Default quantity should update from 1 to 2"
+    },
+    {
+      "scenario": "Update Description and Notes",
+      "testType": "descriptionNotes",
+      "jsonKey": "feeDescNotesUpdate",
+      "updates": {
+        "description": "Updated description after edit",
+        "internalNotes": "Updated internal notes after edit"
+      },
+      "expectedResult": "Description and internal notes should update correctly"
+    },
+    {
+      "scenario": "Toggle Taxable Status",
+      "testType": "taxableStatus",
+      "jsonKey": "feeTaxableToggleUpdate",
+      "updates": {
+        "taxable": false
+      },
+      "expectedResult": "Fee should change from taxable to non-taxable"
+    },
+    {
+      "scenario": "Toggle Passthrough Status",
+      "testType": "passthroughStatus",
+      "jsonKey": "feePassthroughToggleUpdate",
+      "updates": {
+        "passthrough": true
+      },
+      "expectedResult": "Fee should change from passthrough off to on"
+    },
+    {
+      "scenario": "Toggle Active Status",
+      "testType": "activeStatus",
+      "jsonKey": "feeActiveToggleUpdate",
+      "updates": {
+        "active": false
+      },
+      "expectedResult": "Fee should change from active to inactive"
+    },
+    {
+      "scenario": "Update All Fields",
+      "testType": "allFields",
+      "jsonKey": "feeAllFieldsUpdate",
+      "updates": {
+        "cost": "20.00",
+        "price": "30.00",
+        "defaultQuantity": "3.00",
+        "description": "Fully updated description",
+        "internalNotes": "Fully updated internal notes",
+        "taxable": true,
+        "passthrough": true,
+        "active": true
+      },
+      "expectedResult": "All fields should update and persist correctly"
+    },
+    {
+      "scenario": "Update Item Association",
+      "testType": "itemAssociation",
+      "jsonKey": "feeAssociationUpdate",
+      "initialAssociation": {
+        "itemType": "labor",
+        "itemKey": "laborUpdateAcrossApp"
+      },
+      "updates": {
+        "itemType": "part",
+        "itemKey": "taxOn"
+      },
+      "expectedResult": "Associated item should change from labor to part"
+    }
+  ]
+}

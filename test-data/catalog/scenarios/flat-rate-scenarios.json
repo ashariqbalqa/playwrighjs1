@@ -1,0 +1,19 @@
+{
+  "createFlatRate": {
+    "jsonKey": "regressionFlatRate",
+    "testDescription": "Create flat rate item with labor, part, tire, and fee",
+    "amount": "2000",
+    "description": "Complete flat rate service package",
+    "enableDescriptionDisplay": true,
+    "enableQuantityDisplay": true
+  },
+  "createInactiveFlatRate": {
+    "jsonKey": "inactiveFlatRate",
+    "testDescription": "Create inactive flat rate item",
+    "amount": "1500",
+    "description": "Inactive flat rate for testing",
+    "enableDescriptionDisplay": true,
+    "enableQuantityDisplay": true,
+    "status": "inactive"
+  }
+}

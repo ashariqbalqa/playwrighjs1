@@ -1,0 +1,24 @@
+{
+  "promotionalCampaignCustomerEmail": {
+    "name": "Campaign_promotionalCampaignCustomerEmail_1770728645888_296323",
+    "type": "email",
+    "objective": "Objective_promotionalCampaignCustomerEmail_1770728645888_296323",
+    "templateName": "Template_promotionalEmailDefault_1770727958754_388016",
+    "groupName": "Group_customerListGroup_1770728195360_720729",
+    "launchNow": false,
+    "status": "",
+    "timestamp": 1770728645888,
+    "scenario": "Customer-based Email Promotional Campaign"
+  },
+  "promotionalCampaignServiceEmail": {
+    "name": "Campaign_promotionalCampaignServiceEmail_1770728694934_726682",
+    "type": "email",
+    "objective": "Objective_promotionalCampaignServiceEmail_1770728694934_726682",
+    "templateName": "Template_promotionalEmailFestive_1770727983150_174683",
+    "groupName": "Group_servicesListGroup_1770728226843_651780",
+    "launchNow": false,
+    "status": "",
+    "timestamp": 1770728694934,
+    "scenario": "Service-based Email Promotional Campaign"
+  }
+}

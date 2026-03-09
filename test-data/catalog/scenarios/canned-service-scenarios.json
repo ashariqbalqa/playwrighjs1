@@ -1,0 +1,181 @@
+{
+  "scenarios": [
+    {
+      "testType": "createCannedServiceWithAllItems",
+      "scenario": "Create Canned Service with Part, Labor, Tire, and Flat Rate",
+      "description": "Create a new canned service containing part, labor, tire, and flat rate items",
+      "cannedServiceData": {
+        "serviceName": "CannedService",
+        "createNewCategory": true,
+        "categoryName": "Category"
+      },
+      "prerequisiteItems": {
+        "part": "taxOn",
+        "labor": "taxOn",
+        "tire": "taxOn",
+        "flatRate": "cannedServiceFlatRate",
+        "fee": "taxOn"
+      },
+      "itemsToAdd": [
+        {
+          "type": "part",
+          "index": 0
+        },
+        {
+          "type": "labor",
+          "index": 1
+        },
+        {
+          "type": "tire",
+          "index": 2
+        },
+        {
+          "type": "flatRate",
+          "index": 3
+        }
+      ],
+      "jsonKey": "cannedServiceRegression",
+      "expectedToast": "Service created"
+    },
+    {
+      "testType": "createCannedServiceWithFee",
+      "scenario": "Create Canned Service with Part, Labor, Tire, Flat Rate, and Fee",
+      "description": "Create a new canned service containing all item types including fee",
+      "cannedServiceData": {
+        "serviceName": "CannedService",
+        "createNewCategory": true,
+        "categoryName": "Category"
+      },
+      "prerequisiteItems": {
+        "part": "taxOn",
+        "labor": "taxOn",
+        "tire": "taxOn",
+        "flatRate": "cannedServiceFlatRate",
+        "fee": "taxOn"
+      },
+      "itemsToAdd": [
+        {
+          "type": "part",
+          "index": 0
+        },
+        {
+          "type": "labor",
+          "index": 1
+        },
+        {
+          "type": "tire",
+          "index": 2
+        },
+        {
+          "type": "flatRate",
+          "index": 3
+        },
+        {
+          "type": "fee",
+          "index": 4
+        }
+      ],
+      "jsonKey": "cannedServiceWithFee",
+      "expectedToast": "Service created"
+    },
+    {
+      "testType": "createCannedServiceMinimal",
+      "scenario": "Create Canned Service with Minimal Items (Part and Labor only)",
+      "description": "Create a new canned service with only part and labor items",
+      "cannedServiceData": {
+        "serviceName": "CannedServiceMinimal",
+        "createNewCategory": true,
+        "categoryName": "CategoryMinimal"
+      },
+      "prerequisiteItems": {
+        "part": "taxOn",
+        "labor": "taxOn"
+      },
+      "itemsToAdd": [
+        {
+          "type": "part",
+          "index": 0
+        },
+        {
+          "type": "labor",
+          "index": 1
+        }
+      ],
+      "jsonKey": "cannedServiceMinimal",
+      "expectedToast": "Service created"
+    },
+    {
+      "testType": "createInactiveCannedService",
+      "scenario": "Create Inactive Canned Service",
+      "description": "Create a new canned service and set it as inactive",
+      "cannedServiceData": {
+        "serviceName": "CannedServiceInactive",
+        "createNewCategory": true,
+        "categoryName": "CategoryInactive",
+        "active": false
+      },
+      "prerequisiteItems": {
+        "part": "taxOn",
+        "labor": "taxOn",
+        "tire": "taxOn"
+      },
+      "itemsToAdd": [
+        {
+          "type": "part",
+          "index": 0
+        },
+        {
+          "type": "labor",
+          "index": 1
+        },
+        {
+          "type": "tire",
+          "index": 2
+        }
+      ],
+      "jsonKey": "cannedServiceInactive",
+      "expectedToast": "Service created"
+    },
+    {
+      "testType": "createCannedServiceNonTaxable",
+      "scenario": "Create Canned Service with Non-Taxable Items",
+      "description": "Create a new canned service containing non-taxable part, labor, tire, flat rate, and fee",
+      "cannedServiceData": {
+        "serviceName": "CannedServiceNonTaxable",
+        "createNewCategory": true,
+        "categoryName": "CategoryNonTaxable"
+      },
+      "prerequisiteItems": {
+        "part": "taxOff",
+        "labor": "taxOff",
+        "tire": "taxOff",
+        "flatRate": "cannedServiceFlatRate",
+        "fee": "taxOff"
+      },
+      "itemsToAdd": [
+        {
+          "type": "part",
+          "index": 0
+        },
+        {
+          "type": "labor",
+          "index": 1
+        },
+        {
+          "type": "tire",
+          "index": 2
+        },
+        {
+          "type": "flatRate",
+          "index": 3
+        },
+        {
+          "type": "fee",
+          "index": 4
+        }
+      ],
+      "jsonKey": "cannedServiceNonTaxable",
+      "expectedToast": "Service created"
+    }
+  ]
+}

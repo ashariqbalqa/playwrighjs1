@@ -1,0 +1,28 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Tax On",
+      "jsonKey": "taxOn",
+      "partName": "Brake Pad Set Premium",
+      "brand": "Bosch",
+      "cost": "45.00",
+      "price": "75.00",
+      "defaultQuantity": "2.00",
+      "taxable": true,
+      "description": "Premium quality brake pad set for optimal stopping power",
+      "internalNotes": "Stock item - check inventory before ordering"
+    },
+    {
+      "scenario": "Tax Off",
+      "jsonKey": "taxOff",
+      "partName": "Brake Pad Set Economy",
+      "brand": "Bosch",
+      "cost": "25.00",
+      "price": "45.00",
+      "defaultQuantity": "1.00",
+      "taxable": false,
+      "description": "Economy brake pad set for standard use",
+      "internalNotes": "Non-taxable item"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "followupSendEstimate": {
+    "title": "Followup_followupSendEstimate_1770728379278_761528",
+    "objective": "Objective_followupSendEstimate_1770728379278_761528",
+    "customerType": "both",
+    "contact": "all",
+    "event": "sendEstimate",
+    "sendAfterDays": 1,
+    "authorizationStatus": "pending",
+    "type": "email",
+    "templateName": "Template_followupEmailSendEstimate_1770727834731_718059",
+    "timestamp": 1770728379278,
+    "scenario": "Send Estimate Event - Email Follow-up Campaign"
+  },
+  "followupROInvoiced": {
+    "title": "Followup_followupROInvoiced_1770728413263_595252",
+    "objective": "Objective_followupROInvoiced_1770728413263_595252",
+    "customerType": "both",
+    "contact": "all",
+    "event": "roInvoiced",
+    "sendAfterDays": 3,
+    "type": "email",
+    "templateName": "Template_followupEmailROInvoiced_1770727859748_671294",
+    "timestamp": 1770728413263,
+    "scenario": "RO Invoiced Event - Email Follow-up Campaign"
+  },
+  "followupROFullPaid": {
+    "title": "Followup_followupROFullPaid_1770728448228_566031",
+    "objective": "Objective_followupROFullPaid_1770728448228_566031",
+    "customerType": "both",
+    "contact": "all",
+    "event": "roFullPaid",
+    "sendAfterDays": 7,
+    "type": "email",
+    "templateName": "Template_followupEmailROFullPaid_1770727884320_766422",
+    "timestamp": 1770728448228,
+    "scenario": "RO Full Paid Event - Email Follow-up Campaign"
+  },
+  "followupCustomerCreated": {
+    "title": "Followup_followupCustomerCreated_1770728482979_937429",
+    "objective": "Objective_followupCustomerCreated_1770728482979_937429",
+    "customerType": "both",
+    "contact": "all",
+    "event": "customerCreated",
+    "sendAfterDays": 1,
+    "type": "email",
+    "templateName": "Template_followupEmailCustomerCreated_1770727909783_528477",
+    "timestamp": 1770728482979,
+    "scenario": "Customer Created Event - Email Follow-up Campaign"
+  },
+  "followupVehicleCreated": {
+    "title": "Followup_followupVehicleCreated_1770728517022_792372",
+    "objective": "Objective_followupVehicleCreated_1770728517022_792372",
+    "customerType": "both",
+    "contact": "all",
+    "event": "vehicleCreated",
+    "sendAfterDays": 1,
+    "type": "sms",
+    "templateName": "Template_followupSMSVehicleCreated_1770669526675_148012",
+    "timestamp": 1770728517022,
+    "scenario": "Vehicle Created Event - SMS Follow-up Campaign"
+  }
+}

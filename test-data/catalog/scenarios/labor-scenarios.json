@@ -1,0 +1,30 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Tax On",
+      "jsonKey": "taxOn",
+      "laborName": "Oil Change Service",
+      "billableHours": "1.5",
+      "laborRate": "first",
+      "laborRateValue": 60.00,
+      "estimatedHours": "1.0",
+      "costRate": "50",
+      "taxable": true,
+      "description": "Standard oil change service including filter replacement",
+      "internalNotes": "Requires synthetic oil - Taxable item"
+    },
+    {
+      "scenario": "Tax Off",
+      "jsonKey": "taxOff",
+      "laborName": "Brake Service",
+      "billableHours": "2.0",
+      "laborRate": "first",
+      "laborRateValue": 60.00,
+      "estimatedHours": "1.5",
+      "costRate": "45",
+      "taxable": false,
+      "description": "Complete brake inspection and pad replacement",
+      "internalNotes": "Non-taxable service - Check rotor condition"
+    }
+  ]
+}

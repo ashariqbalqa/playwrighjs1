@@ -1,0 +1,254 @@
+{
+  "taxOff": {
+    "feeName": "Shop Supply Fee Standard 1772019709065",
+    "feeType": "fixed",
+    "cost": "3.00",
+    "price": "5.00",
+    "defaultQuantity": "1.00",
+    "taxable": false,
+    "passthrough": false,
+    "active": true,
+    "description": "Shop supplies and consumables fee",
+    "internalNotes": "Non-taxable shop fee",
+    "timestamp": 1772019709065
+  },
+  "taxOn": {
+    "feeName": "Environmental Fee Premium 1772019690439",
+    "feeType": "fixed",
+    "cost": "5.00",
+    "price": "8.00",
+    "defaultQuantity": "1.00",
+    "taxable": true,
+    "passthrough": false,
+    "active": true,
+    "description": "Environmental disposal fee for hazardous materials",
+    "internalNotes": "Standard environmental fee - applies to oil changes",
+    "timestamp": 1772019690439
+  },
+  "passthroughOn": {
+    "feeName": "Passthrough Fee Enabled 1772018700020",
+    "feeType": "fixed",
+    "cost": "10.00",
+    "price": "10.00",
+    "defaultQuantity": "1.00",
+    "taxable": false,
+    "passthrough": true,
+    "active": true,
+    "description": "Fee passed through at cost",
+    "internalNotes": "Passthrough fee - no markup",
+    "timestamp": 1772018700020
+  },
+  "passthroughOff": {
+    "feeName": "Standard Markup Fee 1772018722352",
+    "feeType": "fixed",
+    "cost": "8.00",
+    "price": "12.00",
+    "defaultQuantity": "1.00",
+    "taxable": false,
+    "passthrough": false,
+    "active": true,
+    "description": "Fee with standard markup",
+    "internalNotes": "Normal fee with markup",
+    "timestamp": 1772018722352
+  },
+  "active": {
+    "feeName": "Active Fee Test 1772019778142",
+    "feeType": "fixed",
+    "cost": "6.00",
+    "price": "9.00",
+    "defaultQuantity": "1.00",
+    "taxable": false,
+    "passthrough": false,
+    "active": true,
+    "description": "Active fee for testing",
+    "internalNotes": "Fee is active and available",
+    "timestamp": 1772019778142
+  },
+  "inactive": {
+    "feeName": "Inactive Fee Test 1772019802589",
+    "feeType": "fixed",
+    "cost": "7.00",
+    "price": "11.00",
+    "defaultQuantity": "1.00",
+    "taxable": false,
+    "passthrough": false,
+    "active": false,
+    "description": "Inactive fee for testing",
+    "internalNotes": "Fee is inactive and hidden",
+    "timestamp": 1772019802589
+  },
+  "taxPassthroughOn": {
+    "feeName": "Tax and Passthrough Fee 1772019817620",
+    "feeType": "fixed",
+    "cost": "15.00",
+    "price": "15.00",
+    "defaultQuantity": "1.00",
+    "taxable": true,
+    "passthrough": true,
+    "active": true,
+    "description": "Fee with both tax and passthrough enabled",
+    "internalNotes": "Both taxable and passthrough features enabled",
+    "associateItem": {
+      "itemName": "Update Across App Test Labor 1770840831294-1615"
+    },
+    "timestamp": 1772019817620
+  },
+  "associateTire": {
+    "feeName": "Tire Disposal Fee 1772019846153",
+    "feeType": "fixed",
+    "cost": "5.00",
+    "price": "8.00",
+    "defaultQuantity": "4",
+    "taxable": true,
+    "passthrough": false,
+    "active": true,
+    "description": "Tire disposal and environmental fee",
+    "internalNotes": "Applied per tire for disposal costs",
+    "associateItem": {
+      "itemName": "ACCELERA Pilot Sport 4S 1770894066138"
+    },
+    "timestamp": 1772019846153
+  },
+  "associatePart": {
+    "feeName": "Core Charge Fee 1772019873535",
+    "feeType": "fixed",
+    "cost": "10.00",
+    "price": "15.00",
+    "defaultQuantity": "2.00",
+    "taxable": false,
+    "passthrough": false,
+    "active": true,
+    "description": "Core charge for returnable parts",
+    "internalNotes": "Refundable when old part is returned",
+    "associateItem": {
+      "itemName": "Brake Pad Set Premium"
+    },
+    "timestamp": 1772019873535
+  },
+  "feeForUpdate": {
+    "feeName": "Fee Update Test 1771408819731-6002",
+    "cost": "10.00",
+    "price": "15.00",
+    "defaultQuantity": "1.00",
+    "taxable": true,
+    "passthrough": false,
+    "active": true,
+    "timestamp": "2026-02-18T10:00:27.022Z"
+  },
+  "inactiveFeeSearch": {
+    "feeName": "Inactive Fee Search 1771412800067-8306",
+    "active": false,
+    "timestamp": "2026-02-18T11:06:50.234Z"
+  },
+  "activeFeeSearch": {
+    "feeName": "Active Fee Search 1771412834941-781",
+    "active": true,
+    "timestamp": "2026-02-18T11:07:31.675Z"
+  },
+  "feeROLevelUpdate": {
+    "feeName": "RO Level Update Test Fee 1772027330737",
+    "initialPrice": 35,
+    "initialQuantity": 1,
+    "initialAmount": 35,
+    "updatedPrice": 40,
+    "updatedQuantity": 2,
+    "finalAmount": 80,
+    "priceUpdateVerified": true,
+    "quantityUpdateVerified": true,
+    "amountCalculationsCorrect": true,
+    "timestamp": "2026-02-25T13:49:44.205Z"
+  },
+  "percentageTaxOn": {
+    "feeName": "Percentage Fee Taxable 1772019901750",
+    "feeType": "percentage",
+    "cost": "10",
+    "price": "15",
+    "taxable": true,
+    "passthrough": false,
+    "active": true,
+    "description": "Percentage-based fee with tax",
+    "internalNotes": "10% cost, 15% markup with tax",
+    "timestamp": 1772019901750
+  },
+  "percentageTaxOff": {
+    "feeName": "Percentage Fee Non-Taxable 1772019920754",
+    "feeType": "percentage",
+    "cost": "5",
+    "price": "10",
+    "taxable": false,
+    "passthrough": false,
+    "active": true,
+    "description": "Percentage-based fee without tax",
+    "internalNotes": "5% cost, 10% markup no tax",
+    "timestamp": 1772019920754
+  },
+  "percentageInactive": {
+    "feeName": "Percentage Fee Inactive 1772019941342",
+    "feeType": "percentage",
+    "cost": "8",
+    "price": "12",
+    "taxable": true,
+    "passthrough": false,
+    "active": false,
+    "description": "Inactive percentage-based fee",
+    "internalNotes": "8% cost, 12% markup - currently inactive",
+    "timestamp": 1772019941342
+  },
+  "percentageWithLabor": {
+    "feeName": "Percentage Fee Labor Associated 1772019951815",
+    "feeType": "percentage",
+    "cost": "12",
+    "price": "18",
+    "taxable": true,
+    "passthrough": false,
+    "active": true,
+    "description": "Percentage fee associated with labor",
+    "internalNotes": "12% cost, 18% markup with labor",
+    "associateItem": {
+      "itemName": "Update Across App Test Labor 1770840831294-1615"
+    },
+    "timestamp": 1772019951815
+  },
+  "percentageWithPart": {
+    "feeName": "Percentage Fee Part Associated 1772020000458",
+    "feeType": "percentage",
+    "cost": "6",
+    "price": "9",
+    "defaultQuantity": "2.00",
+    "taxable": false,
+    "passthrough": false,
+    "active": true,
+    "description": "Percentage fee associated with part",
+    "internalNotes": "6% cost, 9% markup with part",
+    "associateItem": {
+      "itemName": "Brake Pad Set Premium"
+    },
+    "timestamp": 1772020000458
+  },
+  "percentageWithTire": {
+    "feeName": "Percentage Fee Tire Associated 1772019975619",
+    "feeType": "percentage",
+    "cost": "7",
+    "price": "10",
+    "defaultQuantity": "4",
+    "taxable": false,
+    "passthrough": false,
+    "active": true,
+    "description": "Percentage fee associated with tire",
+    "internalNotes": "7% cost, 10% markup with tire",
+    "associateItem": {
+      "itemName": "ACCELERA Pilot Sport 4S 1770894066138"
+    },
+    "timestamp": 1772019975619
+  },
+  "percentageFeeForUpdate": {
+    "feeName": "Percentage Fee Update Test 1771444186688-2532",
+    "feeType": "percentage",
+    "cost": "10",
+    "price": "15",
+    "taxable": true,
+    "passthrough": false,
+    "active": true,
+    "timestamp": "2026-02-18T19:49:55.253Z"
+  }
+}

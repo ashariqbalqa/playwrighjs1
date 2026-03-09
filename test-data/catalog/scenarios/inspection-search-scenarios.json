@@ -1,0 +1,56 @@
+{
+  "searchScenarios": [
+    {
+      "scenario": "Active Inspection Search",
+      "jsonKey": "activeInspectionSearch",
+      "inspectionData": {
+        "itemName": "Active Inspection Search",
+        "category": "Test Category Active",
+        "note": "Test active inspection for search functionality",
+        "checkboxes": {
+          "checkbox1": true,
+          "checkbox2": false,
+          "checkbox3": false
+        }
+      },
+      "expectedResult": "Should appear in search results"
+    },
+    {
+      "scenario": "Non-Existent Inspection",
+      "jsonKey": "nonExistentInspection",
+      "searchTerm": "NonExistent Inspection",
+      "expectedResult": "Should show 'No inspection match your search'"
+    },
+    {
+      "scenario": "Partial Name Search",
+      "jsonKey": "partialSearchInspection",
+      "inspectionData": {
+        "itemName": "Partial Search Test Inspection",
+        "category": "Test Category Partial",
+        "note": "Test partial search functionality",
+        "checkboxes": {
+          "checkbox1": true,
+          "checkbox2": true,
+          "checkbox3": false
+        }
+      },
+      "searchTerm": "Partial Search",
+      "expectedResult": "Should appear when searching partial name"
+    },
+    {
+      "scenario": "Search Inspection By Category",
+      "jsonKey": "categorySearchInspection",
+      "inspectionData": {
+        "itemName": "Category Search Test Inspection",
+        "category": "Test Category Search",
+        "note": "Test search by category functionality",
+        "checkboxes": {
+          "checkbox1": true,
+          "checkbox2": false,
+          "checkbox3": true
+        }
+      },
+      "expectedResult": "Should appear when filtering by category"
+    }
+  ]
+}

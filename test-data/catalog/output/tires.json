@@ -1,0 +1,256 @@
+{
+  "taxOn": {
+    "partNumber": "1772020452626",
+    "brand": "ACCELERA",
+    "model": "Pilot Sport 4S",
+    "width": "225",
+    "aspectRatio": "45",
+    "rimDiameter": "17",
+    "tireName": "ACCELERA Pilot Sport 4S 1772020452626",
+    "cost": "125.00",
+    "price": "175.00",
+    "defaultQuantity": "4",
+    "taxable": true,
+    "description": "High-performance summer tire with excellent grip and handling",
+    "internalNotes": "Premium tire - Stock item with tax",
+    "timestamp": 1772020452626
+  },
+  "taxOff": {
+    "partNumber": "1772020467948",
+    "brand": "ACCELERA",
+    "model": "Eagle Sport",
+    "width": "205",
+    "aspectRatio": "55",
+    "rimDiameter": "16",
+    "tireName": "ACCELERA Eagle Sport 1772020467948",
+    "cost": "85.00",
+    "price": "120.00",
+    "defaultQuantity": "4",
+    "taxable": false,
+    "description": "All-season tire for reliable performance",
+    "internalNotes": "Non-taxable item - Check inventory",
+    "timestamp": 1772020467948
+  },
+  "allParamsActiveTaxOn": {
+    "partNumber": "TIRE-PERF-1772020491778",
+    "brand": "ACCELERA",
+    "model": "Pilot Sport 4S Premium",
+    "width": "225",
+    "aspectRatio": "45",
+    "rimDiameter": "17",
+    "cost": "125.00",
+    "price": "175.00",
+    "defaultQuantity": "4",
+    "taxable": true,
+    "active": true,
+    "description": "High-performance summer tire with excellent grip and handling. Features advanced rubber compound for superior traction in dry and wet conditions. Designed for sports cars and high-performance vehicles.",
+    "internalNotes": "Premium tire - taxable item. Maintain stock of 4 sets minimum. Popular for performance vehicle upgrades. Check vehicle compatibility before installation.",
+    "timestamp": 1772020491778
+  },
+  "allParamsActiveTaxOff": {
+    "partNumber": "TIRE-TOURING-1772020507908",
+    "brand": "ACCELERA",
+    "model": "All-Season Touring",
+    "width": "205",
+    "aspectRatio": "55",
+    "rimDiameter": "16",
+    "cost": "85.00",
+    "price": "120.00",
+    "defaultQuantity": "4",
+    "taxable": false,
+    "active": true,
+    "description": "Reliable all-season tire for daily driving. Balanced performance in various weather conditions with enhanced tread life. Suitable for sedans and compact SUVs.",
+    "internalNotes": "Non-taxable tire - service item. Stock level: 6 sets. Popular choice for standard vehicle maintenance. Rotate and balance required upon installation.",
+    "timestamp": 1772020507908
+  },
+  "allParamsInactiveTaxOn": {
+    "partNumber": "TIRE-DEPR-1772020526834",
+    "brand": "ACCELERA",
+    "model": "Deprecated Summer Sport",
+    "width": "215",
+    "aspectRatio": "50",
+    "rimDiameter": "17",
+    "cost": "95.00",
+    "price": "140.00",
+    "defaultQuantity": "4",
+    "taxable": true,
+    "active": false,
+    "description": "Legacy summer tire model replaced by newer technology. Standard performance characteristics for older vehicle applications. Discontinued by manufacturer.",
+    "internalNotes": "Discontinued - taxable item. Limited stock for legacy vehicle service only. Recommend newer Pilot Sport 4S model to customers. Clear remaining inventory.",
+    "timestamp": 1772020526834
+  },
+  "allParamsInactiveTaxOff": {
+    "partNumber": "TIRE-ECON-1772020544441",
+    "brand": "ACCELERA",
+    "model": "Basic Economy",
+    "width": "195",
+    "aspectRatio": "65",
+    "rimDiameter": "15",
+    "cost": "55.00",
+    "price": "85.00",
+    "defaultQuantity": "4",
+    "taxable": false,
+    "active": false,
+    "description": "Basic economy tire for older vehicle models. Standard tread pattern with basic all-season capability. Phased out in favor of improved all-season designs.",
+    "internalNotes": "Service discontinued - non-taxable. Remaining stock for older vehicle fleet maintenance only. No reordering - clear existing inventory at discount.",
+    "timestamp": 1772020544441
+  },
+  "tireWithSingleFee": {
+    "model": "Performance Plus with Fee 1771504965139",
+    "partNumber": "TIRE-FEE-SINGLE-1771504965139",
+    "size": "225/45R17",
+    "cost": "100.00",
+    "price": "150.00",
+    "hasFees": true,
+    "feeCount": 1,
+    "timestamp": "2026-02-19T12:43:04.952Z"
+  },
+  "tireDeleteFee": {
+    "model": "Economy Delete Fee Test 1771505013436",
+    "partNumber": "TIRE-FEE-DELETE-1771505013436",
+    "size": "195/65R15",
+    "cost": "60.00",
+    "price": "95.00",
+    "feeDeleted": true,
+    "timestamp": "2026-02-19T12:44:13.848Z"
+  },
+  "tireWithMultipleFees": {
+    "model": "All-Season with Multiple Fees 1771504987168",
+    "partNumber": "TIRE-FEE-MULTI-1771504987168",
+    "size": "205/55R16",
+    "cost": "90.00",
+    "price": "140.00",
+    "hasFees": true,
+    "feeCount": 2,
+    "timestamp": "2026-02-19T12:43:31.202Z"
+  },
+  "tireForUpdate": {
+    "model": "Tire Update Test 1770893842512",
+    "displayName": "ACCELERA Tire Update Test 1770893842512 225/45 R 17",
+    "partNumber": "1770893842512",
+    "size": "225/45R17",
+    "originalCost": "100.00",
+    "originalPrice": "150.00",
+    "timestamp": "2026-02-12T10:57:41.075Z"
+  },
+  "tireModelUpdate": {
+    "model": "Tire Update Test 1770893842512 - Updated",
+    "timestamp": "2026-02-12T10:58:10.977Z"
+  },
+  "tirePricingUpdate": {
+    "cost": 120,
+    "price": 180,
+    "timestamp": "2026-02-12T10:58:50.752Z"
+  },
+  "tireDescriptionUpdate": {
+    "description": "Updated description with detailed information about the tire specifications and usage",
+    "internalNotes": "Updated internal notes for warehouse staff",
+    "timestamp": "2026-02-12T10:59:10.452Z"
+  },
+  "tireAfterUpdates": {
+    "model": "Tire Update Test 1770893842512 - Updated",
+    "verificationStatus": "passed",
+    "timestamp": "2026-02-12T10:59:30.547Z"
+  },
+  "inactiveTireSearch": {
+    "model": "Inactive Tire Search 1770897641161",
+    "partNumber": "1770897641161",
+    "size": "215/50R17",
+    "active": false,
+    "timestamp": "2026-02-12T12:00:58.168Z"
+  },
+  "activeTireSearch": {
+    "model": "Active Tire Search 1770897703607",
+    "partNumber": "1770897703607",
+    "size": "225/45R17",
+    "active": true,
+    "timestamp": "2026-02-12T12:02:10.859Z"
+  },
+  "tirePricingMatrix": {
+    "model": "Tire Pricing Matrix Test 1770887148919",
+    "partNumber": "PM-TIRE-1770887148919",
+    "size": "225/45R17",
+    "cost": 8,
+    "pricingMatrix1": {
+      "name": "high-low",
+      "calculatedPrice": 11.2,
+      "expectedPrice": 11.2,
+      "markup": 40
+    },
+    "pricingMatrix2": {
+      "name": "Price_Matrix_2",
+      "calculatedPrice": 9.6,
+      "expectedPrice": 9.6,
+      "markup": 20
+    },
+    "finalPricingMatrix": "Price_Matrix_2",
+    "finalPrice": 9.6,
+    "timestamp": "2026-02-12T09:06:12.775Z"
+  },
+  "tireMarkAsInventory": {
+    "model": "Tire Mark As Inventory 1770891594941",
+    "partNumber": "INV-TIRE-1770891594941",
+    "size": "225/45R17",
+    "cost": "7",
+    "price": "8",
+    "defaultQuantity": "4",
+    "markedAsInventory": true,
+    "supplier": "Tire-Supplier-Inventory-1770891594941-6599",
+    "minimumQty": "8",
+    "maximumQty": "16",
+    "location": "first",
+    "timestamp": "2026-02-12T10:20:25.599Z"
+  },
+  "tireROLevelUpdate": {
+    "brand": "ACCELERA",
+    "model": "RO Level Update Test Tire",
+    "partNumber": "RO-TIRE-1772026663177",
+    "size": "225/45R17",
+    "initialPrice": 150,
+    "initialQuantity": 1,
+    "initialAmount": 150,
+    "updatedPrice": 14,
+    "updatedQuantity": 2,
+    "finalAmount": 28,
+    "priceUpdateVerified": true,
+    "quantityUpdateVerified": true,
+    "amountCalculationsCorrect": true,
+    "timestamp": "2026-02-25T13:38:41.235Z"
+  },
+  "tireUpdateAcrossApp": {
+    "brand": "ACCELERA",
+    "model": "UAA Update Across App Test Tire 1770928333151",
+    "partNumber": "UAA-TIRE-1770928333151",
+    "size": "225/45R17",
+    "initialCost": "100",
+    "initialPrice": "150",
+    "initialQty": "4",
+    "initialDesc": "Initial tire description",
+    "updatedCost": "2.00",
+    "updatedPrice": "3.00",
+    "updatedQty": "1.00",
+    "updatedDesc": "desc updated",
+    "catalogCost": "2.00",
+    "catalogPrice": "3.00",
+    "catalogQty": "1.00",
+    "catalogDesc": "desc updated",
+    "updatePropagated": true,
+    "timestamp": "2026-02-12T20:33:36.732Z"
+  },
+  "tirePriceUpdate": {
+    "tireName": "ACCELERA Pilot Sport TIRE-1771855630832-4747",
+    "partNumber": "TIRE-1771855630832-4747",
+    "brand": "ACCELERA",
+    "model": "Pilot Sport",
+    "size": "225/45R17"
+  },
+  "tirePriceUpdateCannedService": {
+    "tireName": "ACCELERA Sport CS TIRE-CS-1771924250936-5606",
+    "partNumber": "TIRE-CS-1771924250936-5606",
+    "brand": "ACCELERA",
+    "model": "Sport CS",
+    "size": "225/45R17",
+    "finalCost": "$80.00",
+    "finalPrice": "$96.00"
+  }
+}

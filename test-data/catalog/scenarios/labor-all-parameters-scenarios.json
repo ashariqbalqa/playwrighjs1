@@ -1,0 +1,60 @@
+{
+  "scenarios": [
+    {
+      "scenario": "All Parameters - Active Labor with Tax",
+      "jsonKey": "allParamsActiveTaxOn",
+      "laborName": "Complete Diagnostic Service",
+      "billableHours": "3.5",
+      "laborRate": "first",
+      "laborRateValue": 60.00,
+      "estimatedHours": "2.5",
+      "costRate": "35",
+      "taxable": true,
+      "active": true,
+      "description": "Comprehensive diagnostic service including computer scan, visual inspection, and detailed report of all vehicle systems",
+      "internalNotes": "Use latest diagnostic equipment. Verify all system codes. Provide detailed customer report with recommendations."
+    },
+    {
+      "scenario": "All Parameters - Active Labor without Tax",
+      "jsonKey": "allParamsActiveTaxOff",
+      "laborName": "Transmission Flush Service",
+      "billableHours": "2.0",
+      "laborRate": "first",
+      "laborRateValue": 60.00,
+      "estimatedHours": "1.75",
+      "costRate": "40",
+      "taxable": false,
+      "active": true,
+      "description": "Complete transmission fluid flush and replacement service with filter change",
+      "internalNotes": "Non-taxable service. Check for metal shavings in old fluid. Replace filter if available."
+    },
+    {
+      "scenario": "All Parameters - Inactive Labor with Tax",
+      "jsonKey": "allParamsInactiveTaxOn",
+      "laborName": "Deprecated Engine Tune-Up",
+      "billableHours": "4.0",
+      "laborRate": "first",
+      "laborRateValue": 60.00,
+      "estimatedHours": "3.0",
+      "costRate": "30",
+      "taxable": true,
+      "active": false,
+      "description": "Traditional engine tune-up service - replaced by modern fuel injection diagnostics",
+      "internalNotes": "Legacy service - only for older vehicles. Not recommended for modern fuel-injected engines."
+    },
+    {
+      "scenario": "All Parameters - Inactive Labor without Tax",
+      "jsonKey": "allParamsInactiveTaxOff",
+      "laborName": "Carburetor Adjustment",
+      "billableHours": "1.5",
+      "laborRate": "first",
+      "laborRateValue": 60.00,
+      "estimatedHours": "1.25",
+      "costRate": "25",
+      "taxable": false,
+      "active": false,
+      "description": "Carburetor cleaning and adjustment service for older vehicles",
+      "internalNotes": "Service discontinued for modern vehicles. Only applicable for classic cars."
+    }
+  ]
+}

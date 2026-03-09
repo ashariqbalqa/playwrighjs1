@@ -1,0 +1,19 @@
+{
+  "searchScenarios": [
+    {
+      "scenario": "Active Checklist Search",
+      "jsonKey": "activeChecklistSearch",
+      "checklistData": {
+        "title": "Active Checklist Search",
+        "category": "Test Category Active"
+      },
+      "expectedResult": "Should appear in search results"
+    },
+    {
+      "scenario": "Non-Existent Checklist",
+      "jsonKey": "nonExistentChecklist",
+      "searchTerm": "NonExistent Checklist",
+      "expectedResult": "Should show 'No inspection checklist match your search'"
+    }
+  ]
+}

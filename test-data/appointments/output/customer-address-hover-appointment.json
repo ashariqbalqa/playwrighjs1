@@ -1,0 +1,12 @@
+{
+  "testExecution": {
+    "timestamp": "2026-02-20T03:20:50.535Z",
+    "customerName": "FirstCustomer 1771557545514",
+    "address": "Alabama Street 7 House 21 ",
+    "zipCode": "20003",
+    "expectedAddress": "Alabama Street 7 House 21 Washington District of Columbia 20003 USA",
+    "totalSteps": 16,
+    "failedSteps": 0,
+    "errors": []
+  }
+}

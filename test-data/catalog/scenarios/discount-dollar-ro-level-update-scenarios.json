@@ -1,0 +1,14 @@
+{
+  "scenarios": [
+    {
+      "testType": "discountDollarROLevelUpdate",
+      "jsonKey": "discountDollarROLevelUpdate",
+      "discountData": {
+        "discountName": "RO Level Update Test Dollar Discount",
+        "discountAmount": "20.00",
+        "active": true,
+        "description": "Dollar discount for testing RO level updates"
+      }
+    }
+  ]
+}

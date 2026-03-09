@@ -1,0 +1,25 @@
+{
+  "percentageFeePartROLevelUpdate": {
+    "feeName": "Percentage Fee Part Test 1771453412334-576",
+    "feeType": "percentage",
+    "feeCostPercentage": "10%",
+    "feePricePercentage": "15%",
+    "associatedPart": "Update Across App Test Part 1770837590302",
+    "partPrice": "$1",
+    "partQuantity": 1,
+    "totalPartPrice": "$1.00",
+    "totalPartCost": "$1.00",
+    "calculationLogic": {
+      "totalPartPrice": "$1 × 1 qty = $1.00",
+      "feeTotalCost": "10% of total part cost = $0.1",
+      "feeTotalPrice": "15% of total part price = $0.15"
+    },
+    "feeOnRO": {
+      "price": "$0.15",
+      "quantity": 1,
+      "amount": "$0.15"
+    },
+    "validationsPass": true,
+    "timestamp": "2026-02-18T22:24:40.680Z"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "regular": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "phone": "555-123-4567",
+    "displayName": "JohnDoe_1772022708432",
+    "timestamp": 1772022718059
+  },
+  "topNav": {
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "phone": "555-987-6543",
+    "displayName": "JaneSmith_1772022729061",
+    "timestamp": 1772022739896
+  },
+  "customerCreatedTrigger": {
+    "firstName": "TriggerTest",
+    "lastName": "Customer_1770729031766_66575",
+    "email": "hasan.customer.autoleap@gmail.com",
+    "phone": "5559031766",
+    "displayName": "TriggerTest_Customer_1770729031766_66575",
+    "triggeredCampaign": "Followup_followupCustomerCreated_1770728482979_937429",
+    "triggerEvent": "customerCreated",
+    "timestamp": 1770729031766
+  }
+}

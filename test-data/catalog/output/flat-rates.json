@@ -1,0 +1,59 @@
+{
+  "regressionFlatRate": {
+    "title": "FlatRate 1772020036355-9506",
+    "amount": "2000",
+    "description": "Complete flat rate service package",
+    "labor": "Oil Change Service 1770892034079-1364",
+    "part": "Brake Pad Set Premium",
+    "tire": "ACCELERA Pilot Sport 4S 1770894066138",
+    "fee": "Environmental Fee Premium 1772019690439",
+    "timestamp": "2026-02-25T11:47:45.548Z"
+  },
+  "inactiveFlatRate": {
+    "title": "FlatRate Inactive 1772020065573-6263",
+    "amount": "1500",
+    "description": "Inactive flat rate for testing",
+    "status": "inactive",
+    "labor": "Oil Change Service 1770892034079-1364",
+    "part": "Brake Pad Set Premium",
+    "tire": "ACCELERA Pilot Sport 4S 1770894066138",
+    "fee": "Environmental Fee Premium 1772019690439",
+    "timestamp": "2026-02-25T11:48:21.479Z"
+  },
+  "flatRateUpdateAcrossApp": {
+    "title": "UpdateAcrossApp 1771671533492-4924",
+    "amount": "500",
+    "description": "Initial flat rate description for update test",
+    "displayDescription": true,
+    "displayQuantity": true
+  },
+  "cannedServiceFlatRate": {
+    "title": "CannedServiceFlatRate 1771671793739-8158",
+    "amount": "600",
+    "description": "Flat rate for canned service test",
+    "displayDescription": true,
+    "displayQuantity": true,
+    "cannedServiceName": "CannedService-1771671793739-8158",
+    "savedFromRO": "48733",
+    "timestamp": 1771671793739
+  },
+  "laborPriceUpdateFlatRate": {
+    "title": "LaborPriceFlatRate 1771855454646-8353",
+    "amount": "400",
+    "description": "Flat rate for labor price validation test",
+    "labor": "LaborPriceUpdate 1771855454646-8353",
+    "part": "Brake Pad Set Premium",
+    "tire": "ACCELERA Pilot Sport 4S 1770894066138",
+    "fee": "Environmental Fee Premium 1771408391724"
+  },
+  "partPriceUpdateFlatRate": {
+    "flatRateTitle": "PartPriceFlatRate 1771855534013-4024",
+    "partName": "PartPriceUpdate 1771855534013-4024",
+    "amount": "400"
+  },
+  "tirePriceUpdateFlatRate": {
+    "flatRateTitle": "TirePriceFlatRate 1771855630832-4747",
+    "tireName": "ACCELERA Pilot Sport TIRE-1771855630832-4747",
+    "amount": "500"
+  }
+}

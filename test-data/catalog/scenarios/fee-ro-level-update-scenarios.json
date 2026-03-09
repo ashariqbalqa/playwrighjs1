@@ -1,0 +1,23 @@
+{
+  "scenarios": [
+    {
+      "testType": "feeROLevelUpdate",
+      "jsonKey": "feeROLevelUpdate",
+      "feeData": {
+        "feeName": "RO Level Update Test Fee",
+        "cost": "20",
+        "price": "35",
+        "defaultQuantity": "1",
+        "description": "Fee for testing RO level price and quantity updates",
+        "internalNotes": "Test fee for RO level data update verification",
+        "taxable": true,
+        "passthrough": false,
+        "active": true
+      },
+      "roUpdates": {
+        "newPrice": "40",
+        "newQuantity": "2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "scenarios": [
+    {
+      "testType": "flatRateUpdateAcrossApp",
+      "jsonKey": "flatRateUpdateAcrossApp",
+      "prerequisiteItems": {
+        "labor": "taxOn",
+        "part": "taxOn",
+        "tire": "taxOn",
+        "fee": "taxOn"
+      },
+      "flatRateData": {
+        "amount": "500",
+        "description": "Initial flat rate description for update test",
+        "enableDescriptionDisplay": true,
+        "enableQuantityDisplay": true
+      },
+      "roUpdates": {
+        "amount": "750",
+        "description": "Updated description from RO"
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "baseDiscount": {
+    "discountName": "Service Level Update Test Discount",
+    "percentageValue": "10",
+    "maxDiscount": "50",
+    "active": true,
+    "description": "Original service level discount for update testing",
+    "internalNotes": "Original notes - to be updated",
+    "includeStartDate": true,
+    "includeEndDate": true
+  },
+  "updateScenarios": [
+    {
+      "scenario": "Update Service Level Percentage Value",
+      "testType": "percentageValue",
+      "jsonKey": "serviceLevelPercentageUpdate",
+      "updates": {
+        "percentageValue": "15"
+      },
+      "expectedResult": "Percentage value should update from 10% to 15%"
+    },
+    {
+      "scenario": "Update Service Level Max Discount",
+      "testType": "maxDiscount",
+      "jsonKey": "serviceLevelMaxDiscountUpdate",
+      "updates": {
+        "maxDiscount": "75"
+      },
+      "expectedResult": "Max discount should update from $50 to $75"
+    },
+    {
+      "scenario": "Update Service Level Description and Notes",
+      "testType": "descriptionNotes",
+      "jsonKey": "serviceLevelDescNotesUpdate",
+      "updates": {
+        "description": "Updated service level discount description",
+        "internalNotes": "Updated internal notes for service level discount"
+      },
+      "expectedResult": "Description and internal notes should update correctly"
+    },
+    {
+      "scenario": "Toggle Service Level Active Status",
+      "testType": "activeStatus",
+      "jsonKey": "serviceLevelActiveToggleUpdate",
+      "updates": {
+        "active": false
+      },
+      "expectedResult": "Service level discount should change from active to inactive"
+    },
+    {
+      "scenario": "Update All Service Level Fields",
+      "testType": "allFields",
+      "jsonKey": "serviceLevelAllFieldsUpdate",
+      "updates": {
+        "percentageValue": "20",
+        "maxDiscount": "100",
+        "description": "Fully updated service level discount description",
+        "internalNotes": "Fully updated service level internal notes",
+        "active": true
+      },
+      "expectedResult": "All service level discount fields should update and persist correctly"
+    }
+  ]
+}

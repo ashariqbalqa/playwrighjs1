@@ -1,0 +1,23 @@
+{
+  "scenarios": [
+    {
+      "testType": "laborUpdateAcrossApp",
+      "jsonKey": "laborUpdateAcrossApp",
+      "laborData": {
+        "laborName": "Update Across App Test Labor",
+        "billableHours": "3",
+        "laborRate": "first",
+        "laborRateValue": 60.00,
+        "estimatedHours": "2.5",
+        "costRate": "35",
+        "description": "Initial labor description"
+      },
+      "roUpdates": {
+        "billableHours": "1",
+        "estimatedHours": "1",
+        "costRate": "25",
+        "description": "desc updated"
+      }
+    }
+  ]
+}

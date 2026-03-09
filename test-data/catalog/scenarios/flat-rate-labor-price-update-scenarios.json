@@ -1,0 +1,31 @@
+{
+  "scenarios": [
+    {
+      "testType": "validateUpdatedLaborPriceInFlatRate",
+      "jsonKey": "laborPriceUpdateFlatRate",
+      "description": "Create labor and flat rate, update labor pricing, and verify changes reflect in flat rate",
+      "prerequisiteItems": {
+        "part": "taxOn",
+        "tire": "taxOn",
+        "fee": "taxOn"
+      },
+      "initialLaborData": {
+        "billableHours": "2",
+        "laborRate": "first",
+        "estimatedHours": "1.5",
+        "costRate": "40",
+        "description": "Initial labor for price update test"
+      },
+      "flatRateData": {
+        "amount": "400",
+        "description": "Flat rate for labor price validation test",
+        "enableDescriptionDisplay": true,
+        "enableQuantityDisplay": true
+      },
+      "laborUpdates": {
+        "billableHours": "3",
+        "estimatedHours": "3"
+      }
+    }
+  ]
+}

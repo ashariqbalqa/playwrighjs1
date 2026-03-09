@@ -1,0 +1,35 @@
+{
+  "regular": {
+    "customerFirstName": "John",
+    "customerLastName": "Doe",
+    "customerDisplayName": "JohnDoe_1772022835796",
+    "vehicleYear": "2020",
+    "vehicleMake": "Honda",
+    "vehicleModel": "Civic",
+    "vehicleTrim": "EX",
+    "timestamp": 1772022852063
+  },
+  "topNav": {
+    "customerFirstName": "Jane",
+    "customerLastName": "Smith",
+    "customerDisplayName": "JaneSmith_1772022869095",
+    "vehicleYear": "2021",
+    "vehicleMake": "Toyota",
+    "vehicleModel": "Camry",
+    "vehicleTrim": "LE",
+    "timestamp": 1772022890477
+  },
+  "vehicleCreatedTrigger": {
+    "vehicle": "2021 Toyota Camry",
+    "customerData": {
+      "firstName": "VehicleTrigger",
+      "lastName": "Customer_1770729144522_93870",
+      "email": "hasan.customer.autoleap@gmail.com",
+      "phone": "5550093870",
+      "displayName": "VehicleTriggerCustomer_1770729144522_93870_1770729150098"
+    },
+    "triggeredCampaign": "Followup_followupVehicleCreated_1770728517022_792372",
+    "triggerEvent": "vehicleCreated",
+    "timestamp": 1770729144522
+  }
+}

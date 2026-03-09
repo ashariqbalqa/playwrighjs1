@@ -1,0 +1,46 @@
+{
+  "searchScenarios": [
+    {
+      "scenario": "Inactive Tire Search",
+      "jsonKey": "inactiveTireSearch",
+      "tireData": {
+        "partNumber": "INACTIVE-TIRE",
+        "brand": "ACCELERA",
+        "model": "Inactive Tire Search",
+        "width": "215",
+        "aspectRatio": "50",
+        "rimDiameter": "17",
+        "cost": "80.00",
+        "price": "120.00",
+        "defaultQuantity": "4",
+        "taxable": true,
+        "active": false,
+        "description": "This tire is inactive for search testing",
+        "internalNotes": "Inactive tire for filter testing"
+      }
+    },
+    {
+      "scenario": "Active Tire Search",
+      "jsonKey": "activeTireSearch",
+      "tireData": {
+        "partNumber": "ACTIVE-TIRE",
+        "brand": "ACCELERA",
+        "model": "Active Tire Search",
+        "width": "225",
+        "aspectRatio": "45",
+        "rimDiameter": "17",
+        "cost": "100.00",
+        "price": "150.00",
+        "defaultQuantity": "4",
+        "taxable": true,
+        "active": true,
+        "description": "This tire is active for search testing",
+        "internalNotes": "Active tire for search testing"
+      }
+    },
+    {
+      "scenario": "Non-Existent Tire",
+      "searchTerm": "NonExistentTire"
+    }
+  ]
+}

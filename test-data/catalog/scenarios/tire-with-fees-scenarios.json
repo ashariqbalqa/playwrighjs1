@@ -1,0 +1,71 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Tire with All Parameters and Single Fee",
+      "testType": "singleFee",
+      "jsonKey": "tireWithSingleFee",
+      "feeKey": "taxOn",
+      "tireData": {
+        "partNumber": "TIRE-FEE-SINGLE",
+        "brand": "ACCELERA",
+        "model": "Performance Plus with Fee",
+        "width": "225",
+        "aspectRatio": "45",
+        "rimDiameter": "17",
+        "cost": "100.00",
+        "price": "150.00",
+        "defaultQuantity": "4",
+        "taxable": true,
+        "active": true,
+        "description": "High-performance tire with single fee attached. Advanced rubber compound for superior traction. Designed for sports cars and performance vehicles.",
+        "internalNotes": "Premium tire with fee - taxable and active. Maintain stock of 4 sets minimum. Popular for performance vehicle upgrades."
+      },
+      "expectedResult": "Tire created successfully with all parameters and calculated total price and cost including fee"
+    },
+    {
+      "scenario": "Tire with All Parameters and Multiple Fees",
+      "testType": "multipleFees",
+      "jsonKey": "tireWithMultipleFees",
+      "feeKey1": "taxOff",
+      "feeKey2": "active",
+      "tireData": {
+        "partNumber": "TIRE-FEE-MULTI",
+        "brand": "ACCELERA",
+        "model": "All-Season with Multiple Fees",
+        "width": "205",
+        "aspectRatio": "55",
+        "rimDiameter": "16",
+        "cost": "90.00",
+        "price": "140.00",
+        "defaultQuantity": "4",
+        "taxable": true,
+        "active": true,
+        "description": "Reliable all-season tire with multiple fees attached. Balanced performance in various weather conditions with enhanced tread life.",
+        "internalNotes": "Active tire with multiple fees - taxable item. Stock level: 6 sets. Popular choice for standard vehicle maintenance."
+      },
+      "expectedResult": "Tire created successfully with all parameters, ready for multiple fee attachment"
+    },
+    {
+      "scenario": "Delete Fee from Tire with All Parameters",
+      "testType": "deleteFee",
+      "jsonKey": "tireDeleteFee",
+      "feeKey": "passthroughOff",
+      "tireData": {
+        "partNumber": "TIRE-FEE-DELETE",
+        "brand": "ACCELERA",
+        "model": "Economy Delete Fee Test",
+        "width": "195",
+        "aspectRatio": "65",
+        "rimDiameter": "15",
+        "cost": "60.00",
+        "price": "95.00",
+        "defaultQuantity": "4",
+        "taxable": false,
+        "active": false,
+        "description": "Basic economy tire for testing fee deletion. Standard performance characteristics for older vehicle applications.",
+        "internalNotes": "Inactive non-taxable tire - service discontinued. Test fee deletion functionality on this item."
+      },
+      "expectedResult": "Fee deleted successfully and tire saved with all parameters"
+    }
+  ]
+}

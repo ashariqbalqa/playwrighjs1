@@ -1,0 +1,35 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Create Original Service Level Percentage Discount",
+      "testType": "originalDiscount",
+      "jsonKey": "serviceLevelPercentageDuplicateOriginal",
+      "discountData": {
+        "discountName": "Duplicate Test Service Level Percentage Discount",
+        "percentageValue": "12",
+        "maxDiscount": "60",
+        "active": true,
+        "description": "Original discount for duplicate name testing",
+        "internalNotes": "This will be duplicated",
+        "includeStartDate": true,
+        "includeEndDate": true
+      }
+    },
+    {
+      "scenario": "Attempt Duplicate Service Level Percentage Discount Name",
+      "testType": "duplicateDiscount",
+      "jsonKey": "serviceLevelPercentageDuplicateAttempt",
+      "discountData": {
+        "discountName": "Duplicate Test Service Level Percentage Discount",
+        "percentageValue": "15",
+        "maxDiscount": "75",
+        "active": true,
+        "description": "Attempting to create duplicate discount name",
+        "internalNotes": "This should fail or show duplicate warning",
+        "includeStartDate": true,
+        "includeEndDate": true
+      },
+      "expectDuplicateError": true
+    }
+  ]
+}

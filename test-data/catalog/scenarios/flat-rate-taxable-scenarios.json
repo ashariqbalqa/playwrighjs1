@@ -1,0 +1,21 @@
+{
+  "validateTaxableFlatRate": {
+    "flatRateTitle": "Taxable Test FlatRate",
+    "description": "Flat rate for taxable validation test",
+    "amount": "2500",
+    "enableDescriptionDisplay": true,
+    "enableQuantityDisplay": true,
+    "initialTaxableStatus": {
+      "tire": "No",
+      "labor": "No",
+      "part": "No",
+      "fee": "Yes"
+    },
+    "updatedTaxableStatus": {
+      "tire": "Yes",
+      "labor": "Yes",
+      "part": "Yes",
+      "fee": "No"
+    }
+  }
+}

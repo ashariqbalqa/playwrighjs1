@@ -1,0 +1,32 @@
+{
+  "scenarios": [
+    {
+      "testType": "validateUpdatedPartPriceInFlatRate",
+      "jsonKey": "partPriceUpdateFlatRate",
+      "description": "Create part and flat rate, update part pricing, and verify changes reflect in flat rate",
+      "prerequisiteItems": {
+        "labor": "taxOn",
+        "tire": "taxOn",
+        "fee": "taxOn"
+      },
+      "initialPartData": {
+        "partNumber": "PART-TEST-001",
+        "manufacturer": "Test Manufacturer",
+        "price": "50",
+        "cost": "30",
+        "quantity": "10",
+        "description": "Initial part for price update test"
+      },
+      "flatRateData": {
+        "amount": "400",
+        "description": "Flat rate for part price validation test",
+        "enableDescriptionDisplay": true,
+        "enableQuantityDisplay": true
+      },
+      "partUpdates": {
+        "price": "75",
+        "cost": "40"
+      }
+    }
+  ]
+}

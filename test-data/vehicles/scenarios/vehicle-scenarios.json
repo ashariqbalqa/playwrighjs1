@@ -1,0 +1,34 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Add Vehicle to Customer",
+      "jsonKey": "regular",
+      "customerFirstName": "John",
+      "customerLastName": "Doe",
+      "customerPhone": "555-123-4567",
+      "customerEmail": "john.doe@test.com",
+      "vehicleSearchQuery": "Honda Civic 2020",
+      "vehicleSelection": "2020 Honda Civic EX ",
+      "vehicleYear": "2020",
+      "vehicleMake": "Honda",
+      "vehicleModel": "Civic",
+      "vehicleTrim": "EX",
+      "creationType": "customerPage"
+    },
+    {
+      "scenario": "Add Vehicle from Top Navigation",
+      "jsonKey": "topNav",
+      "customerFirstName": "Jane",
+      "customerLastName": "Smith",
+      "customerPhone": "555-987-6543",
+      "customerEmail": "jane.smith@test.com",
+      "vehicleSearchQuery": "Toyota Camry 2021",
+      "vehicleSelection": "2021 Toyota Camry",
+      "vehicleYear": "2021",
+      "vehicleMake": "Toyota",
+      "vehicleModel": "Camry",
+      "vehicleTrim": "LE",
+      "creationType": "topNav"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "regressionInspection": {
+    "itemName": "Inspection Item 1772020110296-1928",
+    "category": "Test Category 1772020110296-1928",
+    "note": "test item",
+    "checkboxes": {
+      "checkbox1": true,
+      "checkbox2": true,
+      "checkbox3": true
+    },
+    "timestamp": "2026-02-25T11:48:52.846Z"
+  },
+  "inspectionForUpdate": {
+    "itemName": "Inspection Update Test 1771512649252-4959",
+    "category": "Test Category Base 1771512649252-4959",
+    "note": "initial note",
+    "timestamp": "2026-02-19T14:50:59.887Z"
+  },
+  "inspectionNameUpdate": {
+    "itemName": "Inspection Update Test 1771512649252-4959 - Updated",
+    "timestamp": "2026-02-19T14:51:23.873Z"
+  },
+  "inspectionCategoryUpdate": {
+    "itemName": "Inspection Update Test 1771512649252-4959 - Updated",
+    "category": "Updated Category 1771512683888-9539",
+    "timestamp": "2026-02-19T14:51:49.941Z"
+  },
+  "inspectionAfterUpdates": {
+    "itemName": "Inspection Update Test 1771512649252-4959 - Updated",
+    "note": "test item updated",
+    "timestamp": "2026-02-19T14:52:13.080Z"
+  },
+  "activeInspectionSearch": {
+    "itemName": "Active Inspection Search 1771514049789-8664",
+    "category": "Test Category Active 1771514049789-8664",
+    "note": "Test active inspection for search functionality",
+    "timestamp": "2026-02-19T15:14:19.614Z"
+  },
+  "partialSearchInspection": {
+    "itemName": "Partial Search Test Inspection 1771513350018-2978",
+    "category": "Test Category Partial 1771513350018-2978",
+    "note": "Test partial search functionality",
+    "timestamp": "2026-02-19T15:02:40.240Z"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "scenarios": [
+    {
+      "testType": "markAsInventory",
+      "jsonKey": "tireMarkAsInventory",
+      "tireData": {
+        "partNumber": "INV-TIRE",
+        "brand": "ACCELERA",
+        "model": "Tire Mark As Inventory",
+        "width": "225",
+        "aspectRatio": "45",
+        "rimDiameter": "17",
+        "cost": "7",
+        "price": "8",
+        "defaultQuantity": "4",
+        "markAsInventory": true,
+        "supplier": "Tire-Supplier-Inventory",
+        "minimumQty": "8",
+        "maximumQty": "16",
+        "location": "first"
+      }
+    }
+  ]
+}

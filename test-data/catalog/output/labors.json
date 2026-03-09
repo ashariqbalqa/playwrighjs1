@@ -1,0 +1,161 @@
+{
+  "taxOn": {
+    "laborName": "Oil Change Service 1772020173780-5881",
+    "billableHours": "1.5",
+    "laborRate": "first",
+    "laborRateValue": 60,
+    "estimatedHours": "1.0",
+    "costRate": "50",
+    "taxable": true,
+    "description": "Standard oil change service including filter replacement",
+    "internalNotes": "Requires synthetic oil - Taxable item",
+    "totalPrice": "90.00",
+    "totalCost": "50.00",
+    "timestamp": 1772020173780
+  },
+  "taxOff": {
+    "laborName": "Brake Service 1772020187534-141",
+    "billableHours": "2.0",
+    "laborRate": "first",
+    "laborRateValue": 60,
+    "estimatedHours": "1.5",
+    "costRate": "45",
+    "taxable": false,
+    "description": "Complete brake inspection and pad replacement",
+    "internalNotes": "Non-taxable service - Check rotor condition",
+    "totalPrice": "120.00",
+    "totalCost": "67.50",
+    "timestamp": 1772020187534
+  },
+  "laborForUpdate": {
+    "laborName": "Labor Update Test 1770892779740-4384",
+    "originalTotalPrice": "300.00",
+    "originalTotalCost": "140.00",
+    "timestamp": "2026-02-12T10:39:53.288Z"
+  },
+  "laborAfterUpdates": {
+    "laborName": "Labor Update Test 1770892779740-4384 - Updated",
+    "estimatedHours": "10",
+    "costRate": "12",
+    "totalCost": "120.00",
+    "timestamp": "2026-02-12T10:40:36.095Z"
+  },
+  "laborDeleteFee": {
+    "laborName": "Labor Delete Fee Test 1771504396831-3140",
+    "billableHours": "6",
+    "estimatedHours": "5",
+    "feeDeleted": true,
+    "timestamp": "2026-02-19T12:33:37.876Z"
+  },
+  "laborWithSingleFee": {
+    "laborName": "Labor with Single Fee 1772021373714-7126",
+    "billableHours": "5",
+    "estimatedHours": "4",
+    "hasFees": true,
+    "feeCount": 1,
+    "timestamp": "2026-02-25T12:09:54.431Z"
+  },
+  "laborWithMultipleFees": {
+    "laborName": "Labor with Multiple Fees 1772021396579-3903",
+    "billableHours": "8",
+    "estimatedHours": "6",
+    "hasFees": true,
+    "feeCount": 2,
+    "timestamp": "2026-02-25T12:10:21.541Z"
+  },
+  "laborFeeCalculation": {
+    "laborName": "Labor Fee Calculation 1771504419993-1141",
+    "baseTotalPrice": "600.00",
+    "baseTotalCost": "400.00",
+    "priceWithFee": "600.00",
+    "costWithFee": "400.00",
+    "hasFees": true,
+    "timestamp": "2026-02-19T12:34:01.060Z"
+  },
+  "inactiveLaborSearch": {
+    "laborName": "Inactive Labor Search 1770897193069-438",
+    "active": false,
+    "timestamp": "2026-02-12T11:53:27.099Z"
+  },
+  "activeLaborSearch": {
+    "laborName": "Active Labor Search 1770897330630-4042",
+    "active": true,
+    "timestamp": "2026-02-12T11:55:48.357Z"
+  },
+  "allParamsActiveTaxOn": {
+    "laborName": "Complete Diagnostic Service 1772020214673-4025",
+    "billableHours": "3.5",
+    "laborRate": "first",
+    "laborRateValue": 60,
+    "estimatedHours": "2.5",
+    "costRate": "35",
+    "taxable": true,
+    "active": true,
+    "description": "Comprehensive diagnostic service including computer scan, visual inspection, and detailed report of all vehicle systems",
+    "internalNotes": "Use latest diagnostic equipment. Verify all system codes. Provide detailed customer report with recommendations.",
+    "totalPrice": "210.00",
+    "totalCost": "87.50",
+    "timestamp": 1772020214673
+  },
+  "allParamsActiveTaxOff": {
+    "laborName": "Transmission Flush Service 1772020228165-9848",
+    "billableHours": "2.0",
+    "laborRate": "first",
+    "laborRateValue": 60,
+    "estimatedHours": "1.75",
+    "costRate": "40",
+    "taxable": false,
+    "active": true,
+    "description": "Complete transmission fluid flush and replacement service with filter change",
+    "internalNotes": "Non-taxable service. Check for metal shavings in old fluid. Replace filter if available.",
+    "totalPrice": "120.00",
+    "totalCost": "70.00",
+    "timestamp": 1772020228165
+  },
+  "allParamsInactiveTaxOn": {
+    "laborName": "Deprecated Engine Tune-Up 1772020242132-124",
+    "billableHours": "4.0",
+    "laborRate": "first",
+    "laborRateValue": 60,
+    "estimatedHours": "3.0",
+    "costRate": "30",
+    "taxable": true,
+    "active": false,
+    "description": "Traditional engine tune-up service - replaced by modern fuel injection diagnostics",
+    "internalNotes": "Legacy service - only for older vehicles. Not recommended for modern fuel-injected engines.",
+    "totalPrice": "240.00",
+    "totalCost": "90.00",
+    "timestamp": 1772020242132
+  },
+  "allParamsInactiveTaxOff": {
+    "laborName": "Carburetor Adjustment 1772020256418-4457",
+    "billableHours": "1.5",
+    "laborRate": "first",
+    "laborRateValue": 60,
+    "estimatedHours": "1.25",
+    "costRate": "25",
+    "taxable": false,
+    "active": false,
+    "description": "Carburetor cleaning and adjustment service for older vehicles",
+    "internalNotes": "Service discontinued for modern vehicles. Only applicable for classic cars.",
+    "totalPrice": "90.00",
+    "totalCost": "31.25",
+    "timestamp": 1772020256418
+  },
+  "laborPriceUpdate": {
+    "laborName": "LaborPriceUpdate 1771855454646-8353",
+    "billableHours": "2",
+    "laborRate": "first",
+    "estimatedHours": "1.5",
+    "costRate": "40",
+    "description": "Initial labor for price update test"
+  },
+  "laborPriceUpdateCannedService": {
+    "laborName": "LaborCannedServiceUpdate 1771922847475-3632",
+    "billableHours": "2",
+    "laborRate": "first",
+    "estimatedHours": "1.5",
+    "costRate": "40",
+    "description": "Initial labor for canned service price update test"
+  }
+}

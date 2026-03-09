@@ -1,0 +1,24 @@
+{
+  "leadSourceBasic": {
+    "name": "LeadSource_leadSourceBasic_1770728284780_430460",
+    "category": "Category_leadSourceBasic_1770728284780_430460",
+    "showOnAppointment": false,
+    "copyLink": "https://myalp.io/88hrya",
+    "timestamp": 1770728284780,
+    "scenario": "Lead Source - Basic"
+  },
+  "leadSourceWithAppointmentForm": {
+    "name": "LeadSource_leadSourceWithAppointmentForm_1770728314738_796135",
+    "category": "Category_leadSourceWithAppointmentForm_1770728314738_796135",
+    "showOnAppointment": true,
+    "copyLink": "https://myalp.io/rlwnlo",
+    "timestamp": 1770728314738,
+    "scenario": "Lead Source - Show on Appointment Form"
+  },
+  "validationTestLeadSource": {
+    "name": "ValidateLeadSource_1770728894011_698744",
+    "category": "ValidateCategory_1770728894011_698744",
+    "showOnAppointment": false,
+    "copyLink": "https://myalp.io/i44s83"
+  }
+}

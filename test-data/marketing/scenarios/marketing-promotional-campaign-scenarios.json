@@ -1,0 +1,22 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Customer-based Email Promotional Campaign",
+      "jsonKey": "promotionalCampaignCustomerEmail",
+      "type": "email",
+      "groupType": "customer",
+      "templateKey": "promotionalEmailDefault",
+      "groupKey": "customerListGroup",
+      "launchNow": false
+    },
+    {
+      "scenario": "Service-based Email Promotional Campaign",
+      "jsonKey": "promotionalCampaignServiceEmail",
+      "type": "email",
+      "groupType": "service",
+      "templateKey": "promotionalEmailFestive",
+      "groupKey": "servicesListGroup",
+      "launchNow": false
+    }
+  ]
+}

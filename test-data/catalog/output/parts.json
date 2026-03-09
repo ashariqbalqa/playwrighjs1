@@ -1,0 +1,242 @@
+{
+  "taxOn": {
+    "partNumber": "1772020282457",
+    "partName": "Brake Pad Set Premium",
+    "brand": "Bosch",
+    "supplier": "Supplier-AddPart-1772020282457-8144",
+    "cost": "45.00",
+    "price": "75.00",
+    "defaultQuantity": "2.00",
+    "taxable": true,
+    "description": "Premium quality brake pad set for optimal stopping power",
+    "internalNotes": "Stock item - check inventory before ordering",
+    "timestamp": 1772020282457
+  },
+  "taxOff": {
+    "partNumber": "1772020306749",
+    "partName": "Brake Pad Set Economy",
+    "brand": "Bosch",
+    "supplier": "Supplier-AddPart-1772020306749-1975",
+    "cost": "25.00",
+    "price": "45.00",
+    "defaultQuantity": "1.00",
+    "taxable": false,
+    "description": "Economy brake pad set for standard use",
+    "internalNotes": "Non-taxable item",
+    "timestamp": 1772020306749
+  },
+  "allParamsActiveTaxOn": {
+    "partNumber": "COMP-FILTER-1772020338840",
+    "partName": "Complete Air Filter Assembly 1772020338840",
+    "brand": "K&N",
+    "supplier": "Supplier-AllParams-1772020338840-9968",
+    "cost": "85.00",
+    "price": "135.00",
+    "defaultQuantity": "1.00",
+    "taxable": true,
+    "active": true,
+    "description": "High-performance air filter assembly with complete mounting hardware. Includes filter element, housing, mounting brackets, and installation instructions. Designed for maximum airflow and filtration efficiency.",
+    "internalNotes": "Premium product line. Check compatibility with vehicle year and model before ordering. Requires special handling during installation.",
+    "timestamp": 1772020338840
+  },
+  "allParamsActiveTaxOff": {
+    "partNumber": "OIL-FILTER-PREM-1772020362671",
+    "partName": "Premium Oil Filter 1772020362671",
+    "brand": "Mobil 1",
+    "supplier": "Supplier-AllParams-1772020362671-6818",
+    "cost": "12.00",
+    "price": "22.00",
+    "defaultQuantity": "5.00",
+    "taxable": false,
+    "active": true,
+    "description": "Premium synthetic oil filter with advanced filtration technology. Captures 99% of contaminants while maintaining optimal oil flow. Extended service life up to 15,000 miles.",
+    "internalNotes": "Non-taxable service item. Popular item - maintain adequate stock levels. Bulk discount available for quantities over 50 units.",
+    "timestamp": 1772020362671
+  },
+  "allParamsInactiveTaxOn": {
+    "partNumber": "OLD-SPARK-PLUG-1772020385563",
+    "partName": "Deprecated Spark Plug Set 1772020385563",
+    "brand": "NGK",
+    "supplier": "Supplier-AllParams-1772020385563-9071",
+    "cost": "35.00",
+    "price": "55.00",
+    "defaultQuantity": "4.00",
+    "taxable": true,
+    "active": false,
+    "description": "Legacy spark plug set for older vehicle models. Replaced by newer iridium technology. Standard copper core construction with basic heat range.",
+    "internalNotes": "Discontinued item - only for older vehicles. Limited stock remaining. Refer customers to newer iridium plug alternatives.",
+    "timestamp": 1772020385563
+  },
+  "allParamsInactiveTaxOff": {
+    "partNumber": "OLD-CABIN-FILTER-1772020410255",
+    "partName": "Basic Cabin Air Filter 1772020410255",
+    "brand": "WIX",
+    "supplier": "Supplier-AllParams-1772020410255-5539",
+    "cost": "8.00",
+    "price": "15.00",
+    "defaultQuantity": "2.00",
+    "taxable": false,
+    "active": false,
+    "description": "Basic cabin air filter for older vehicle models. Standard particulate filtration without activated carbon layer.",
+    "internalNotes": "Service discontinued - replaced by premium carbon-activated filters. Remaining inventory for older vehicle servicing only.",
+    "timestamp": 1772020410255
+  },
+  "inactivePartSearch": {
+    "partName": "Inactive Part Search 1770897422857",
+    "partNumber": "1770897422857",
+    "active": false,
+    "timestamp": "2026-02-12T11:57:27.810Z"
+  },
+  "activePartSearch": {
+    "partName": "Active Part Search 1770897472306",
+    "partNumber": "1770897472306",
+    "active": true,
+    "timestamp": "2026-02-12T11:58:19.939Z"
+  },
+  "partForUpdate": {
+    "partName": "Part Update Test 1770893707920",
+    "partNumber": "1770893707920",
+    "originalCost": "100.00",
+    "originalPrice": "150.00",
+    "timestamp": "2026-02-12T10:55:34.832Z"
+  },
+  "partNameUpdate": {
+    "partName": "Part Update Test 1770893707920 - Updated",
+    "timestamp": "2026-02-12T10:55:52.637Z"
+  },
+  "partPricingUpdate": {
+    "cost": 120,
+    "price": 180,
+    "timestamp": "2026-02-12T10:56:21.537Z"
+  },
+  "partDescriptionUpdate": {
+    "description": "Updated description with detailed information about the part specifications and usage",
+    "internalNotes": "Updated internal notes for warehouse staff",
+    "timestamp": "2026-02-12T10:56:47.220Z"
+  },
+  "partAfterUpdates": {
+    "partName": "Part Update Test 1770893707920 - Updated",
+    "cost": 120,
+    "price": 180,
+    "description": "Updated description with detailed information about the part specifications and usage",
+    "internalNotes": "Updated internal notes for warehouse staff",
+    "timestamp": "2026-02-12T10:56:58.180Z"
+  },
+  "partWithSingleFee": {
+    "partName": "Part with Single Fee 1771504687432",
+    "partNumber": "PART-FEE-SINGLE-1771504687432",
+    "cost": "50.00",
+    "price": "85.00",
+    "hasFees": true,
+    "feeCount": 1,
+    "timestamp": "2026-02-19T12:38:41.017Z"
+  },
+  "partWithMultipleFees": {
+    "partName": "Part with Multiple Fees 1771504723322",
+    "partNumber": "PART-FEE-MULTI-1771504723322",
+    "cost": "75.00",
+    "price": "120.00",
+    "hasFees": true,
+    "feeCount": 2,
+    "timestamp": "2026-02-19T12:39:18.925Z"
+  },
+  "partDeleteFee": {
+    "partName": "Part Delete Fee Test 1771504761175",
+    "partNumber": "PART-FEE-DELETE-1771504761175",
+    "cost": "40.00",
+    "price": "70.00",
+    "feeDeleted": true,
+    "timestamp": "2026-02-19T12:39:51.628Z"
+  },
+  "partFeeCalculation": {
+    "partName": "Part Fee Calculation 1771504793900",
+    "partNumber": "PART-FEE-CALC-1771504793900",
+    "baseCost": 65,
+    "basePrice": 105,
+    "costWithFee": 65,
+    "priceWithFee": 105,
+    "hasFees": true,
+    "timestamp": "2026-02-19T12:40:24.169Z"
+  },
+  "partMarkAsInventory": {
+    "partName": "Part Mark As Inventory 1772021558993",
+    "partNumber": "INV-PART-1772021558993",
+    "supplier": "Supplier-Inventory-1772021558993-514",
+    "cost": "10",
+    "price": "15",
+    "defaultQty": "4",
+    "markedAsInventory": true,
+    "minimumQty": "8",
+    "maximumQty": "16",
+    "location": "first",
+    "description": "Description: Part Marked As Inventory",
+    "internalNotes": "Internal Notes: Part Marked As Inventory",
+    "timestamp": "2026-02-25T12:13:07.867Z"
+  },
+  "partPricingMatrix": {
+    "partName": "Part Pricing Matrix Test 1772021595515",
+    "partNumber": "PM-PART-1772021595515",
+    "cost": 10,
+    "pricingMatrix1": {
+      "name": "high-low",
+      "calculatedPrice": 14,
+      "expectedPrice": 14,
+      "markup": 40
+    },
+    "pricingMatrix2": {
+      "name": "Price_Matrix_2",
+      "calculatedPrice": 12,
+      "expectedPrice": 12,
+      "markup": 20
+    },
+    "finalPricingMatrix": "Price_Matrix_2",
+    "finalPrice": 12,
+    "timestamp": "2026-02-25T12:13:32.525Z"
+  },
+  "partDescriptionRO": {
+    "partName": "Part Description RO Test 1770835700971",
+    "partNumber": "DESC-RO-1770835700971",
+    "description": "This is a test part description that should appear in the RO",
+    "roDescription": "This is a test part description that should appear in the RO",
+    "descriptionMatches": true,
+    "timestamp": "2026-02-11T18:49:23.086Z"
+  },
+  "partROLevelUpdate": {
+    "partName": "RO Level Update Test Part 1772026586495",
+    "partNumber": "RO-UPD-1772026586495",
+    "initialPrice": 20,
+    "initialQuantity": 1,
+    "initialAmount": 20,
+    "updatedPrice": 14,
+    "updatedQuantity": 2,
+    "finalAmount": 28,
+    "priceUpdateVerified": true,
+    "quantityUpdateVerified": true,
+    "amountCalculationsCorrect": true,
+    "timestamp": "2026-02-25T13:37:23.619Z"
+  },
+  "partUpdateAcrossApp": {
+    "partName": "Update Across App Test Part 1770837590302",
+    "partNumber": "UAA-1770837590302",
+    "initialCost": "10",
+    "initialPrice": "20",
+    "initialQty": "1",
+    "initialDesc": "Initial part description",
+    "updatedCost": "$1.00",
+    "updatedPrice": "$1.00",
+    "updatedQty": "1.00",
+    "updatedDesc": "desc updated",
+    "catalogCost": "$1.00",
+    "catalogPrice": "$1.00",
+    "catalogQty": "1.00",
+    "catalogDesc": "desc updated",
+    "updatePropagated": true,
+    "timestamp": "2026-02-11T19:21:19.631Z"
+  },
+  "partPriceUpdateCannedService": {
+    "partName": "PartCannedServiceUpdate 1771923704310-8049",
+    "partNumber": "PART-CS-UPDATE",
+    "finalCost": "$30.00",
+    "finalPrice": "$42.00"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Labor with Single Fee",
+      "testType": "singleFee",
+      "jsonKey": "laborWithSingleFee",
+      "feeKey": "taxOn",
+      "laborData": {
+        "laborName": "Labor with Single Fee",
+        "billableHours": "5",
+        "laborRate": "first",
+        "estimatedHours": "4",
+        "costRate": "30",
+        "taxable": true,
+        "description": "Labor with single fee attached",
+        "internalNotes": "Test labor with fees"
+      },
+      "expectedResult": "Labor created successfully with calculated total price and cost"
+    },
+    {
+      "scenario": "Labor with Multiple Fees",
+      "testType": "multipleFees",
+      "jsonKey": "laborWithMultipleFees",
+      "feeKey1": "taxOff",
+      "feeKey2": "active",
+      "laborData": {
+        "laborName": "Labor with Multiple Fees",
+        "billableHours": "8",
+        "laborRate": "first",
+        "estimatedHours": "6",
+        "costRate": "40",
+        "taxable": true,
+        "description": "Labor with multiple fees attached",
+        "internalNotes": "Test multiple fees on labor"
+      },
+      "expectedResult": "Labor created successfully, ready for multiple fee attachment"
+    },
+    {
+      "scenario": "Delete Fee from Labor",
+      "testType": "deleteFee",
+      "jsonKey": "laborDeleteFee",
+      "feeKey": "passthroughOff",
+      "laborData": {
+        "laborName": "Labor Delete Fee Test",
+        "billableHours": "6",
+        "laborRate": "first",
+        "estimatedHours": "5",
+        "costRate": "35",
+        "taxable": true,
+        "description": "Labor for testing fee deletion"
+      },
+      "expectedResult": "Labor created successfully for fee deletion workflow test"
+    },
+    {
+      "scenario": "Verify Labor Fee Calculations",
+      "testType": "feeCalculations",
+      "jsonKey": "laborFeeCalculation",
+      "feeKey": "passthroughOn",
+      "laborData": {
+        "laborName": "Labor Fee Calculation",
+        "billableHours": "10",
+        "laborRate": "first",
+        "estimatedHours": "8",
+        "costRate": "50",
+        "taxable": true,
+        "description": "Labor for testing fee calculations"
+      },
+      "expectedResult": "Labor created with verified calculations, ready for fee addition and calculation verification"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scenarios": [
+    {
+      "testType": "markAsInventory",
+      "jsonKey": "partMarkAsInventory",
+      "partData": {
+        "partName": "Part Mark As Inventory",
+        "partNumber": "INV-PART",
+        "brand": "first",
+        "cost": "10",
+        "price": "15",
+        "defaultQty": "4",
+        "markAsInventory": true,
+        "minimumQty": "8",
+        "maximumQty": "16",
+        "location": "first",
+        "description": "Description: Part Marked As Inventory",
+        "internalNotes": "Internal Notes: Part Marked As Inventory"
+      }
+    }
+  ]
+}

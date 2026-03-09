@@ -1,0 +1,34 @@
+{
+  "customerListGroup": {
+    "name": "Group_customerListGroup_1770728195360_720729",
+    "description": "Description_customerListGroup_1770728195360",
+    "type": "customer-list",
+    "selectFirstCustomer": false,
+    "timestamp": 1770728195360,
+    "scenario": "Customer List Group"
+  },
+  "servicesListGroup": {
+    "name": "Group_servicesListGroup_1770728226843_651780",
+    "description": "Description_servicesListGroup_1770728226843",
+    "type": "services-list",
+    "selectFirstCustomer": false,
+    "timestamp": 1770728226843,
+    "scenario": "Services List Group"
+  },
+  "validationTestGroup": {
+    "customerListGroup": {
+      "name": "ValidateGroup_1770728776299_573408",
+      "description": "ValidateGroupDescription_1770728776299",
+      "type": "customer-list",
+      "selectFirstCustomer": false
+    },
+    "serviceListGroup": {
+      "name": "ValidateServiceGroup_1770728776299_573408",
+      "description": "ValidateServiceGroupDescription_1770728776299",
+      "type": "services-list",
+      "selectFirstCustomer": false
+    },
+    "timestamp": 1770728776299,
+    "validationComplete": true
+  }
+}

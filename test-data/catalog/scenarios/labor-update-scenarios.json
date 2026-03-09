@@ -1,0 +1,56 @@
+{
+  "baseLabor": {
+    "laborName": "Labor Update Test",
+    "billableHours": "5",
+    "laborRate": "first",
+    "laborRateValue": 60,
+    "estimatedHours": "4",
+    "costRate": "35",
+    "taxable": true,
+    "description": "Original description for update test",
+    "internalNotes": "Original internal notes"
+  },
+  "updateScenarios": [
+    {
+      "scenario": "Update Labor Name",
+      "testType": "name",
+      "jsonKey": "laborNameUpdate",
+      "updates": {
+        "nameSuffix": " - Updated"
+      },
+      "expectedResult": "Labor name should be updated and persisted"
+    },
+    {
+      "scenario": "Update Billable Hours",
+      "testType": "billableHours",
+      "jsonKey": "laborBillableHoursUpdate",
+      "updates": {
+        "billableHours": "20"
+      },
+      "expectedResult": "Total price should recalculate based on new billable hours"
+    },
+    {
+      "scenario": "Update Cost Details",
+      "testType": "costDetails",
+      "jsonKey": "laborCostDetailsUpdate",
+      "updates": {
+        "estimatedHours": "10",
+        "costRate": "12"
+      },
+      "expectedResult": "Total cost should recalculate: 10 x $12 = $120"
+    },
+    {
+      "scenario": "Update All Fields",
+      "testType": "allFields",
+      "jsonKey": "laborAllFieldsUpdate",
+      "updates": {
+        "billableHours": "8",
+        "estimatedHours": "6",
+        "costRate": "25",
+        "description": "Updated description after full edit",
+        "internalNotes": "Updated internal notes"
+      },
+      "expectedResult": "All fields should update and persist correctly"
+    }
+  ]
+}

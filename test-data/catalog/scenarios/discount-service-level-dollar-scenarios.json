@@ -1,0 +1,60 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Service Level Dollar Discount Small Amount",
+      "testType": "serviceLevelDollarSmall",
+      "jsonKey": "serviceLevelDollarSmall",
+      "discountData": {
+        "discountName": "Service Level Dollar 25",
+        "discountAmount": "25",
+        "active": true,
+        "description": "25 dollar service level discount for basic services",
+        "internalNotes": "Small tier dollar discount",
+        "includeStartDate": true,
+        "includeEndDate": true
+      }
+    },
+    {
+      "scenario": "Service Level Dollar Discount Medium Amount",
+      "testType": "serviceLevelDollarMedium",
+      "jsonKey": "serviceLevelDollarMedium",
+      "discountData": {
+        "discountName": "Service Level Dollar 50",
+        "discountAmount": "50",
+        "active": true,
+        "description": "50 dollar service level discount for standard services",
+        "internalNotes": "Medium tier dollar discount",
+        "includeStartDate": true,
+        "includeEndDate": true
+      }
+    },
+    {
+      "scenario": "Service Level Dollar Discount Large Amount",
+      "testType": "serviceLevelDollarLarge",
+      "jsonKey": "serviceLevelDollarLarge",
+      "discountData": {
+        "discountName": "Service Level Dollar 100",
+        "discountAmount": "100",
+        "active": true,
+        "description": "100 dollar service level discount for premium customers",
+        "internalNotes": "Premium tier dollar discount - approval required",
+        "includeStartDate": true,
+        "includeEndDate": true
+      }
+    },
+    {
+      "scenario": "Service Level Dollar Discount Inactive",
+      "testType": "serviceLevelDollarInactive",
+      "jsonKey": "serviceLevelDollarInactive",
+      "discountData": {
+        "discountName": "Service Level Dollar Inactive Test",
+        "discountAmount": "30",
+        "active": false,
+        "description": "Inactive service level dollar discount for testing",
+        "internalNotes": "Test discount - do not activate in production",
+        "includeStartDate": true,
+        "includeEndDate": true
+      }
+    }
+  ]
+}

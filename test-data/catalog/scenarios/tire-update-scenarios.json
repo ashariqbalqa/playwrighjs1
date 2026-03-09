@@ -1,0 +1,53 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Base Tire for Updates",
+      "jsonKey": "tireForUpdate",
+      "tireData": {
+        "partNumber": "UPDATE-TEST",
+        "brand": "ACCELERA",
+        "model": "Tire Update Test",
+        "width": "225",
+        "aspectRatio": "45",
+        "rimDiameter": "17",
+        "cost": "100.00",
+        "price": "150.00",
+        "defaultQuantity": "4",
+        "taxable": true,
+        "description": "Original tire for update testing",
+        "internalNotes": "Will be updated in subsequent tests"
+      }
+    },
+    {
+      "scenario": "Update Tire Model",
+      "jsonKey": "tireModelUpdate",
+      "updateFields": {
+        "model": " - Updated"
+      },
+      "description": "Append text to tire model"
+    },
+    {
+      "scenario": "Update Tire Pricing",
+      "jsonKey": "tirePricingUpdate",
+      "updateFields": {
+        "cost": "120.00",
+        "price": "180.00"
+      },
+      "description": "Update cost and price values"
+    },
+    {
+      "scenario": "Update Tire Description",
+      "jsonKey": "tireDescriptionUpdate",
+      "updateFields": {
+        "description": "Updated description with detailed information about the tire specifications and usage",
+        "internalNotes": "Updated internal notes for warehouse staff"
+      },
+      "description": "Update description and internal notes"
+    },
+    {
+      "scenario": "Verify Updates Persistence",
+      "jsonKey": "tireAfterUpdates",
+      "description": "Navigate away and back to verify updates are saved"
+    }
+  ]
+}

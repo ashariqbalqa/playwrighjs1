@@ -1,0 +1,26 @@
+{
+  "scenarios": [
+    {
+      "testType": "validateUpdatedTirePriceInCannedService",
+      "jsonKey": "tirePriceUpdateCannedService",
+      "description": "Create tire and canned service, update tire pricing matrix, and verify changes reflect in canned service",
+      "prerequisiteItems": {
+        "labor": "taxOn",
+        "part": "taxOn"
+      },
+      "initialTireData": {
+        "partNumber": "TIRE-CS-UPDATE",
+        "brand": "ACCELERA",
+        "model": "Sport CS",
+        "size": "225/45R17",
+        "cost": "80",
+        "price": "120",
+        "quantity": "4",
+        "description": "Initial tire for canned service price update test"
+      },
+      "cannedServiceData": {
+        "serviceName": "CannedServiceTireUpdate"
+      }
+    }
+  ]
+}

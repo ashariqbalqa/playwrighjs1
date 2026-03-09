@@ -1,0 +1,78 @@
+{
+  "ro": {
+    "roNumber": "47512",
+    "roTitle": "— JaneSmith_1770713626442",
+    "customer": "JaneSmith_1770713626442",
+    "vehicle": "2021 Toyota Camry",
+    "vehicleSearchQuery": "2021 Toyota Camry",
+    "serviceName": "0w20 Oil & Filter Service",
+    "workflowStatus": "Paid",
+    "estimateSent": true,
+    "paymentStatus": "Paid",
+    "marketingTriggersCompleted": true,
+    "timestamp": 1770722989866
+  },
+  "finalizedFullyPaid": {
+    "roNumber": "11753",
+    "customer": "JaneSmith_1771364209128",
+    "vehicle": "2021 Toyota Camry",
+    "status": "Fully Paid - Finalized",
+    "timestamp": 1771450217302
+  },
+  "finalizedSendAsAR": {
+    "roNumber": "11894",
+    "customer": "JaneSmith_1771621834027",
+    "vehicle": "2021 Toyota Camry",
+    "status": "Send to AR - Finalized (Full Payment)",
+    "timestamp": 1771710411101
+  },
+  "finalizedThirdParty": {
+    "roNumber": "11884",
+    "customer": "JaneSmith_1771621834027",
+    "vehicle": "2021 Toyota Camry",
+    "status": "3rd Party - Finalized (Full Payment)",
+    "timestamp": 1771706120649
+  },
+  "finalizedThirdPartyPartialPayment": {
+    "roNumber": "11882",
+    "customer": "JaneSmith_1771621834027",
+    "vehicle": "2021 Toyota Camry",
+    "partialPayment": "1.00",
+    "status": "3rd Party - Finalized (Partial Payment)",
+    "timestamp": 1771705718540
+  },
+  "finalizedThirdPartyCashPartialPayment": {
+    "roNumber": "11886",
+    "customer": "JaneSmith_1771621834027",
+    "vehicle": "2021 Toyota Camry",
+    "partialPayment": "1.00",
+    "paymentType": "Cash",
+    "status": "3rd Party - Finalized (Cash Partial Payment)",
+    "timestamp": 1771706623772
+  },
+  "finalizedThirdPartyWithoutPayment": {
+    "roNumber": "11883",
+    "customer": "JaneSmith_1771621834027",
+    "vehicle": "2021 Toyota Camry",
+    "payment": "None",
+    "status": "3rd Party - Finalized (No Payment)",
+    "timestamp": 1771705907639
+  },
+  "finalizedThirdPartyCreditMemo": {
+    "roNumber": "11885",
+    "customer": "JaneSmith_1771621834027",
+    "vehicle": "2021 Toyota Camry",
+    "creditMemoAmount": "2000",
+    "paymentType": "Credit Memo",
+    "status": "3rd Party - Finalized (Credit Memo)",
+    "timestamp": 1771706422682
+  },
+  "backdatedThirdParty": {
+    "roNumber": "11970",
+    "customer": "JaneSmith_1771621834027",
+    "vehicle": "2021 Toyota Camry",
+    "status": "3rd Party - Finalized (Full Payment) - Backdated",
+    "backdatedDate": "Feb 21, 2026",
+    "timestamp": 1771854950764
+  }
+}

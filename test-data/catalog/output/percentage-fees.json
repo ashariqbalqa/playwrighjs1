@@ -1,0 +1,25 @@
+{
+  "percentageFeeROLevelUpdate": {
+    "feeName": "Percentage Fee RO Test 1771453515138-9776",
+    "feeType": "percentage",
+    "feeCostPercentage": "10%",
+    "feePricePercentage": "15%",
+    "associatedLabor": "Oil Change",
+    "laborPriceRate": "$60",
+    "laborBillableHours": 1.5,
+    "totalLaborPrice": "$90.00",
+    "totalLaborCost": "$75.00",
+    "calculationLogic": {
+      "totalLaborPrice": "$60 × 1.5 hrs = $90.00",
+      "feeTotalCost": "10% of total labor cost = $7.5",
+      "feeTotalPrice": "15% of total labor price = $13.50"
+    },
+    "feeOnRO": {
+      "price": "$9",
+      "quantity": 1.5,
+      "amount": "$13.5"
+    },
+    "validationsPass": true,
+    "timestamp": "2026-02-18T22:26:20.873Z"
+  }
+}

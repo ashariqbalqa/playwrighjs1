@@ -1,0 +1,12 @@
+{
+  "roWorkflowCampaigns": {
+    "roNumber": "47512",
+    "customer": "JaneSmith_1770713626442",
+    "scheduledCampaigns": [
+      "sendEstimate",
+      "roInvoiced",
+      "roFullPaid"
+    ],
+    "validatedAt": 1770729215621
+  }
+}

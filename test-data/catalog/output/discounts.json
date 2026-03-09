@@ -1,0 +1,285 @@
+{
+  "dollarDiscount": {
+    "discountName": "Discount-1772019106407-h8png",
+    "discountAmount": "10.00",
+    "discountDescription": "Fixed dollar discount for repair orders",
+    "internalNotes": "Standard discount for loyal customers",
+    "timestamp": 1772019106407
+  },
+  "higherDiscount": {
+    "discountName": "Discount-1772019121222-xsvl1",
+    "discountAmount": "25.00",
+    "discountDescription": "Higher value discount for promotional campaigns",
+    "internalNotes": "Use for special promotions only",
+    "timestamp": 1772019121222
+  },
+  "discountPercentageROLevelActive": {
+    "discountName": "RO Level Discount Percentage Active-xqd9o",
+    "percentageValue": "5",
+    "maxDiscount": "10",
+    "active": true,
+    "description": "Active percentage discount for RO level with 5% discount and $10 maximum cap",
+    "internalNotes": "Active discount - applies automatically when conditions are met",
+    "toastMessage": "\n              \n              \n                Alert\n                Discount name must be unique\n              \n              \n            ",
+    "timestamp": "2026-02-16T20:37:24.680Z"
+  },
+  "discountPercentageROLevelInactive": {
+    "discountName": "RO Level Discount Percentage Inactive-p25hq",
+    "percentageValue": "3",
+    "maxDiscount": "5",
+    "active": false,
+    "description": "Inactive percentage discount for RO level - temporarily disabled for testing",
+    "internalNotes": "Inactive discount - will not apply until reactivated",
+    "toastMessage": "\n            \n            \n              Success\n              Discount created\n            \n            \n          ",
+    "timestamp": "2026-02-16T08:56:14.420Z"
+  },
+  "discountForUpdate": {
+    "discountName": "Discount Update Test 1771266666127-1652",
+    "percentageValue": "10",
+    "maxDiscount": "50",
+    "active": true,
+    "timestamp": "2026-02-16T18:31:33.026Z"
+  },
+  "discountAfterUpdates": {
+    "discountName": "Discount Update Test 1771241213687-3114 - Updated",
+    "percentageValue": "15",
+    "maxDiscount": "100",
+    "active": false,
+    "timestamp": "2026-02-16T11:29:08.907Z"
+  },
+  "inactiveDiscountSearch": {
+    "discountName": "Inactive Discount Search 1771273931791-2553",
+    "active": false,
+    "timestamp": "2026-02-16T20:32:37.407Z"
+  },
+  "activeDiscountSearch": {
+    "discountName": "Active Discount Search 1771266609907-6177",
+    "active": true,
+    "timestamp": "2026-02-16T18:30:49.780Z"
+  },
+  "discountROLevelUpdate": {
+    "discountName": "RO Level Update Test Discount 1772026739769-8699",
+    "percentageValue": "10",
+    "maxDiscount": "100",
+    "timestamp": "2026-02-25T13:40:37.366Z"
+  },
+  "discountUpdateAcrossApp": {
+    "discountName": "Update Across App Discount 1771266433793-6899",
+    "initialPercentage": "15",
+    "updatedPercentage": "20",
+    "initialMaxDiscount": "50",
+    "updatedMaxDiscount": "75",
+    "timestamp": "2026-02-16T18:28:47.590Z"
+  },
+  "discountDollarROLevelActive": {
+    "discountName": "RO Level Discount Dollar Active-bu55q",
+    "discountAmount": "15.00",
+    "active": true,
+    "description": "Active fixed dollar discount for RO level with $15 discount",
+    "internalNotes": "Active dollar discount - applies automatically when conditions are met",
+    "toastMessage": "\n              \n              \n                Alert\n                Discount name must be unique\n              \n              \n            ",
+    "timestamp": "2026-02-25T11:33:08.274Z"
+  },
+  "discountDollarROLevelInactive": {
+    "discountName": "RO Level Discount Dollar Inactive-7uvtb",
+    "discountAmount": "20.00",
+    "active": false,
+    "description": "Inactive fixed dollar discount for RO level - temporarily disabled for testing",
+    "internalNotes": "Inactive dollar discount - will not apply until reactivated",
+    "toastMessage": "\n              \n              \n                Alert\n                Discount name must be unique\n              \n              \n            ",
+    "timestamp": "2026-02-25T11:33:31.958Z"
+  },
+  "discountDollarROLevelHighValue": {
+    "discountName": "RO Level Discount Dollar High Value-ffnhf",
+    "discountAmount": "25.00",
+    "active": true,
+    "description": "High value fixed dollar discount for RO level",
+    "internalNotes": "Premium dollar discount for high-value customers",
+    "toastMessage": "\n            \n            \n              Success\n              Discount created\n            \n            \n          ",
+    "timestamp": "2026-02-25T11:34:19.853Z"
+  },
+  "dollarDiscountForUpdate": {
+    "discountName": "Dollar Discount Update Test 1771309803947-7999",
+    "discountAmount": "15.00",
+    "active": true,
+    "timestamp": "2026-02-17T06:30:27.458Z"
+  },
+  "discountDollarUpdateAcrossApp": {
+    "discountName": "Dollar Discount Update Across App Test 1771319467625-213",
+    "initialAmount": "15.00",
+    "updatedAmount": "30.00",
+    "timestamp": "2026-02-17T09:12:51.625Z"
+  },
+  "discountDollarROLevelUpdate": {
+    "discountName": "RO Level Update Test Dollar Discount 1771319140573-1819",
+    "discountAmount": "20.00",
+    "timestamp": "2026-02-17T09:07:11.558Z"
+  },
+  "serviceLevelPercentageWithMaxCap": {
+    "discountName": "Service Level Percentage 10 Max 50 1772019507425-9694",
+    "percentageValue": "10",
+    "maxDiscount": "50",
+    "active": true,
+    "timestamp": "2026-02-25T11:39:05.701Z"
+  },
+  "serviceLevelPercentageLowRate": {
+    "discountName": "Service Level Percentage 5 Max 25 1772019545715-447",
+    "percentageValue": "5",
+    "maxDiscount": "25",
+    "active": true,
+    "timestamp": "2026-02-25T11:39:44.030Z"
+  },
+  "serviceLevelPercentageHighRate": {
+    "discountName": "Service Level Percentage 15 Max 100 1772019584040-5820",
+    "percentageValue": "15",
+    "maxDiscount": "100",
+    "active": true,
+    "timestamp": "2026-02-25T11:40:22.165Z"
+  },
+  "serviceLevelPercentageInactive": {
+    "discountName": "Service Level Percentage Inactive Test 1772018601753-8483",
+    "percentageValue": "8",
+    "maxDiscount": "30",
+    "active": false,
+    "timestamp": "2026-02-25T11:24:11.425Z"
+  },
+  "activeServiceLevelPercentageSearch": {
+    "discountName": "Search Active Service Level Percentage 1771327473615-8735",
+    "active": true,
+    "timestamp": "2026-02-17T11:25:01.555Z"
+  },
+  "inactiveServiceLevelPercentageSearch": {
+    "discountName": "Search Inactive Service Level Percentage 1771327501626-8057",
+    "active": false,
+    "timestamp": "2026-02-17T11:25:30.346Z"
+  },
+  "serviceLevelPercentageUpdateBase": {
+    "discountName": "Service Level Update Test Discount 1771328005647-6902",
+    "percentageValue": "10",
+    "maxDiscount": "50",
+    "timestamp": "2026-02-17T11:33:54.051Z"
+  },
+  "serviceLevelPercentageUpdate": {
+    "discountName": "Service Level Update Test Discount 1771328005647-6902",
+    "updates": {
+      "percentageValue": "15"
+    },
+    "timestamp": "2026-02-17T11:34:31.235Z"
+  },
+  "serviceLevelMaxDiscountUpdate": {
+    "discountName": "Service Level Update Test Discount 1771328005647-6902",
+    "updates": {
+      "maxDiscount": "75"
+    },
+    "timestamp": "2026-02-17T11:35:08.380Z"
+  },
+  "serviceLevelDescNotesUpdate": {
+    "discountName": "Service Level Update Test Dollar Discount 1771333724577-7128",
+    "updates": {
+      "description": "Updated service level dollar discount description",
+      "internalNotes": "Updated internal notes for service level dollar discount"
+    },
+    "timestamp": "2026-02-17T13:10:27.217Z"
+  },
+  "serviceLevelActiveToggleUpdate": {
+    "discountName": "Service Level Update Test Dollar Discount 1771333724577-7128",
+    "updates": {
+      "active": false
+    },
+    "timestamp": "2026-02-17T13:11:05.346Z"
+  },
+  "serviceLevelAllFieldsUpdate": {
+    "discountName": "Service Level Update Test Dollar Discount 1771333724577-7128",
+    "updates": {
+      "discountAmount": "80",
+      "description": "Fully updated service level dollar discount description",
+      "internalNotes": "Fully updated service level dollar internal notes",
+      "active": true
+    },
+    "timestamp": "2026-02-17T13:11:46.297Z"
+  },
+  "serviceLevelPercentageDuplicateOriginal": {
+    "discountName": "Duplicate Test Service Level Percentage Discount",
+    "percentageValue": "12",
+    "maxDiscount": "60",
+    "timestamp": "2026-02-17T11:49:58.402Z"
+  },
+  "serviceLevelPercentageDuplicateAttempt": {
+    "discountName": "Duplicate Test Service Level Percentage Discount",
+    "duplicateAttempt": true,
+    "toastMessage": "Alert\n                Discount name must be unique",
+    "isDuplicateError": true,
+    "wasCreated": false,
+    "timestamp": "2026-02-17T11:50:27.410Z"
+  },
+  "serviceLevelPercentageValidationMissingName": {
+    "scenario": "Missing Required Field - Discount Name",
+    "testType": "missingDiscountName",
+    "expectedError": "required|name",
+    "timestamp": "2026-02-17T11:58:21.642Z"
+  },
+  "serviceLevelPercentageValidationMissingPercentage": {
+    "scenario": "Missing Required Field - Percentage Value",
+    "testType": "missingPercentageValue",
+    "expectedError": "required|percentage",
+    "timestamp": "2026-02-17T11:58:50.004Z"
+  },
+  "serviceLevelPercentageValidationMissingMaxDiscount": {
+    "scenario": "Missing Required Field - Max Discount",
+    "testType": "missingMaxDiscount",
+    "expectedError": "required|max",
+    "timestamp": "2026-02-17T11:59:19.226Z"
+  },
+  "serviceLevelPercentageValidationOver100": {
+    "scenario": "Invalid Percentage - Greater than 100",
+    "testType": "invalidPercentageOver100",
+    "expectedError": "invalid|percentage|100",
+    "timestamp": "2026-02-17T11:54:50.048Z"
+  },
+  "serviceLevelDollarSmall": {
+    "discountName": "Service Level Dollar 25 1772019322959-7598",
+    "discountAmount": "25",
+    "active": true,
+    "timestamp": "2026-02-25T11:36:01.850Z"
+  },
+  "serviceLevelDollarMedium": {
+    "discountName": "Service Level Dollar 50 1772019361868-5826",
+    "discountAmount": "50",
+    "active": true,
+    "timestamp": "2026-02-25T11:36:43.716Z"
+  },
+  "serviceLevelDollarLarge": {
+    "discountName": "Service Level Dollar 100 1772019403726-6989",
+    "discountAmount": "100",
+    "active": true,
+    "timestamp": "2026-02-25T11:37:24.346Z"
+  },
+  "serviceLevelDollarInactive": {
+    "discountName": "Service Level Dollar Inactive Test 1772019444358-6340",
+    "discountAmount": "30",
+    "active": false,
+    "timestamp": "2026-02-25T11:38:12.372Z"
+  },
+  "serviceLevelDollarUpdateBase": {
+    "discountName": "Service Level Update Test Dollar Discount 1771333724577-7128",
+    "discountAmount": "40",
+    "timestamp": "2026-02-17T13:09:12.644Z"
+  },
+  "serviceLevelDollarUpdate": {
+    "discountName": "Service Level Update Test Dollar Discount 1771333724577-7128",
+    "updates": {
+      "discountAmount": "60"
+    },
+    "timestamp": "2026-02-17T13:09:49.822Z"
+  },
+  "activeServiceLevelDollarSearch": {
+    "discountName": "Search Active Service Level Dollar 1771334017161-5395",
+    "active": true,
+    "timestamp": "2026-02-17T13:14:04.527Z"
+  },
+  "inactiveServiceLevelDollarSearch": {
+    "discountName": "Search Inactive Service Level Dollar 1771334044567-1190",
+    "active": false,
+    "timestamp": "2026-02-17T13:14:32.437Z"
+  }
+}

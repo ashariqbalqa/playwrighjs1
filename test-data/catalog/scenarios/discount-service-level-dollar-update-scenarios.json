@@ -1,0 +1,45 @@
+{
+  "baseDiscount": {
+    "discountName": "Service Level Update Test Dollar Discount",
+    "discountAmount": "40",
+    "active": true,
+    "description": "Base service level dollar discount for update testing",
+    "internalNotes": "This discount will be updated in various ways",
+    "includeStartDate": true,
+    "includeEndDate": true
+  },
+  "updateScenarios": [
+    {
+      "scenario": "Update Service Level Dollar Amount",
+      "jsonKey": "serviceLevelDollarUpdate",
+      "updates": {
+        "discountAmount": "60"
+      }
+    },
+    {
+      "scenario": "Update Service Level Description and Notes",
+      "jsonKey": "serviceLevelDescNotesUpdate",
+      "updates": {
+        "description": "Updated service level dollar discount description",
+        "internalNotes": "Updated internal notes for service level dollar discount"
+      }
+    },
+    {
+      "scenario": "Toggle Service Level Active Status",
+      "jsonKey": "serviceLevelActiveToggleUpdate",
+      "updates": {
+        "active": false
+      }
+    },
+    {
+      "scenario": "Update All Service Level Fields",
+      "jsonKey": "serviceLevelAllFieldsUpdate",
+      "updates": {
+        "discountAmount": "80",
+        "description": "Fully updated service level dollar discount description",
+        "internalNotes": "Fully updated service level dollar internal notes",
+        "active": true
+      }
+    }
+  ]
+}

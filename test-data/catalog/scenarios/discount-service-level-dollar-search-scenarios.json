@@ -1,0 +1,42 @@
+{
+  "searchScenarios": [
+    {
+      "scenario": "Search Active Service Level Dollar Discount",
+      "searchType": "activeDiscount",
+      "discountData": {
+        "discountName": "Search Active Service Level Dollar",
+        "discountAmount": "45",
+        "active": true,
+        "description": "Active service level dollar discount for search testing",
+        "internalNotes": "This discount should appear in search with active filter",
+        "includeStartDate": true,
+        "includeEndDate": true
+      },
+      "jsonKey": "activeServiceLevelDollarSearch"
+    },
+    {
+      "scenario": "Search Inactive Service Level Dollar Discount",
+      "searchType": "inactiveDiscount",
+      "discountData": {
+        "discountName": "Search Inactive Service Level Dollar",
+        "discountAmount": "35",
+        "active": false,
+        "description": "Inactive service level dollar discount for search testing",
+        "internalNotes": "This discount should NOT appear with active filter ON",
+        "includeStartDate": true,
+        "includeEndDate": true
+      },
+      "jsonKey": "inactiveServiceLevelDollarSearch"
+    },
+    {
+      "scenario": "Search Non-Existent Service Level Dollar Discount",
+      "searchType": "nonExistent",
+      "searchTerm": "NonExistent Service Level Dollar Discount"
+    },
+    {
+      "scenario": "Search Service Level Dollar Discount by Partial Name",
+      "searchType": "partialName",
+      "searchTerm": "Service Level Dollar"
+    }
+  ]
+}

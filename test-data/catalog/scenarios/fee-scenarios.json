@@ -1,0 +1,232 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Tax On",
+      "jsonKey": "taxOn",
+      "feeName": "Environmental Fee Premium",
+      "feeType": "fixed",
+      "cost": "5.00",
+      "price": "8.00",
+      "defaultQuantity": "1.00",
+      "taxable": true,
+      "passthrough": false,
+      "active": true,
+      "description": "Environmental disposal fee for hazardous materials",
+      "internalNotes": "Standard environmental fee - applies to oil changes"
+    },
+    {
+      "scenario": "Tax Off",
+      "jsonKey": "taxOff",
+      "feeName": "Shop Supply Fee Standard",
+      "feeType": "fixed",
+      "cost": "3.00",
+      "price": "5.00",
+      "defaultQuantity": "1.00",
+      "taxable": false,
+      "passthrough": false,
+      "active": true,
+      "description": "Shop supplies and consumables fee",
+      "internalNotes": "Non-taxable shop fee"
+    },
+    {
+      "scenario": "Passthrough On",
+      "jsonKey": "passthroughOn",
+      "feeName": "Passthrough Fee Enabled",
+      "feeType": "fixed",
+      "cost": "10.00",
+      "price": "10.00",
+      "defaultQuantity": "1.00",
+      "taxable": false,
+      "passthrough": true,
+      "active": true,
+      "description": "Fee passed through at cost",
+      "internalNotes": "Passthrough fee - no markup"
+    },
+    {
+      "scenario": "Passthrough Off",
+      "jsonKey": "passthroughOff",
+      "feeName": "Standard Markup Fee",
+      "feeType": "fixed",
+      "cost": "8.00",
+      "price": "12.00",
+      "defaultQuantity": "1.00",
+      "taxable": false,
+      "passthrough": false,
+      "active": true,
+      "description": "Fee with standard markup",
+      "internalNotes": "Normal fee with markup"
+    },
+    {
+      "scenario": "Active",
+      "jsonKey": "active",
+      "feeName": "Active Fee Test",
+      "feeType": "fixed",
+      "cost": "6.00",
+      "price": "9.00",
+      "defaultQuantity": "1.00",
+      "taxable": false,
+      "passthrough": false,
+      "active": true,
+      "description": "Active fee for testing",
+      "internalNotes": "Fee is active and available"
+    },
+    {
+      "scenario": "Inactive",
+      "jsonKey": "inactive",
+      "feeName": "Inactive Fee Test",
+      "feeType": "fixed",
+      "cost": "7.00",
+      "price": "11.00",
+      "defaultQuantity": "1.00",
+      "taxable": false,
+      "passthrough": false,
+      "active": false,
+      "description": "Inactive fee for testing",
+      "internalNotes": "Fee is inactive and hidden"
+    },
+    {
+      "scenario": "Tax and Passthrough On",
+      "jsonKey": "taxPassthroughOn",
+      "feeName": "Tax and Passthrough Fee",
+      "feeType": "fixed",
+      "cost": "15.00",
+      "price": "15.00",
+      "defaultQuantity": "1.00",
+      "taxable": true,
+      "passthrough": true,
+      "active": true,
+      "description": "Fee with both tax and passthrough enabled",
+      "internalNotes": "Both taxable and passthrough features enabled",
+      "associateItem": {
+        "itemType": "labor",
+        "itemKey": "laborUpdateAcrossApp"
+      }
+    },
+    {
+      "scenario": "Associate with Tire",
+      "jsonKey": "associateTire",
+      "feeName": "Tire Disposal Fee",
+      "feeType": "fixed",
+      "cost": "5.00",
+      "price": "8.00",
+      "defaultQuantity": "4.00",
+      "taxable": true,
+      "passthrough": false,
+      "active": true,
+      "description": "Tire disposal and environmental fee",
+      "internalNotes": "Applied per tire for disposal costs",
+      "associateItem": {
+        "itemType": "tire",
+        "itemKey": "taxOn"
+      }
+    },
+    {
+      "scenario": "Associate with Part",
+      "jsonKey": "associatePart",
+      "feeName": "Core Charge Fee",
+      "feeType": "fixed",
+      "cost": "10.00",
+      "price": "15.00",
+      "defaultQuantity": "2.00",
+      "taxable": false,
+      "passthrough": false,
+      "active": true,
+      "description": "Core charge for returnable parts",
+      "internalNotes": "Refundable when old part is returned",
+      "associateItem": {
+        "itemType": "part",
+        "itemKey": "taxOn"
+      }
+    },
+    {
+      "scenario": "Percentage Fee - Tax On",
+      "jsonKey": "percentageTaxOn",
+      "feeName": "Percentage Fee Taxable",
+      "feeType": "percentage",
+      "cost": "10",
+      "price": "15",
+      "taxable": true,
+      "passthrough": false,
+      "active": true,
+      "description": "Percentage-based fee with tax",
+      "internalNotes": "10% cost, 15% markup with tax"
+    },
+    {
+      "scenario": "Percentage Fee - Tax Off",
+      "jsonKey": "percentageTaxOff",
+      "feeName": "Percentage Fee Non-Taxable",
+      "feeType": "percentage",
+      "cost": "5",
+      "price": "10",
+      "taxable": false,
+      "passthrough": false,
+      "active": true,
+      "description": "Percentage-based fee without tax",
+      "internalNotes": "5% cost, 10% markup no tax"
+    },
+    {
+      "scenario": "Percentage Fee - Inactive",
+      "jsonKey": "percentageInactive",
+      "feeName": "Percentage Fee Inactive",
+      "feeType": "percentage",
+      "cost": "8",
+      "price": "12",
+      "taxable": true,
+      "passthrough": false,
+      "active": false,
+      "description": "Inactive percentage-based fee",
+      "internalNotes": "8% cost, 12% markup - currently inactive"
+    },
+    {
+      "scenario": "Percentage Fee - With Labor",
+      "jsonKey": "percentageWithLabor",
+      "feeName": "Percentage Fee Labor Associated",
+      "feeType": "percentage",
+      "cost": "12",
+      "price": "18",
+      "taxable": true,
+      "passthrough": false,
+      "active": true,
+      "description": "Percentage fee associated with labor",
+      "internalNotes": "12% cost, 18% markup with labor",
+      "associateItem": {
+        "itemType": "labor",
+        "itemKey": "laborUpdateAcrossApp"
+      }
+    },
+    {
+      "scenario": "Percentage Fee - With Tire",
+      "jsonKey": "percentageWithTire",
+      "feeName": "Percentage Fee Tire Associated",
+      "feeType": "percentage",
+      "cost": "7",
+      "price": "10",
+      "taxable": false,
+      "passthrough": false,
+      "active": true,
+      "description": "Percentage fee associated with tire",
+      "internalNotes": "7% cost, 10% markup with tire",
+      "associateItem": {
+        "itemType": "tire",
+        "itemKey": "taxOn"
+      }
+    },
+    {
+      "scenario": "Percentage Fee - With Part",
+      "jsonKey": "percentageWithPart",
+      "feeName": "Percentage Fee Part Associated",
+      "feeType": "percentage",
+      "cost": "6",
+      "price": "9",
+      "taxable": false,
+      "passthrough": false,
+      "active": true,
+      "description": "Percentage fee associated with part",
+      "internalNotes": "6% cost, 9% markup with part",
+      "associateItem": {
+        "itemType": "part",
+        "itemKey": "taxOn"
+      }
+    }
+  ]
+}

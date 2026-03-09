@@ -1,0 +1,64 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Service Level Percentage Discount with Max Cap",
+      "testType": "serviceLevelPercentageWithMaxCap",
+      "jsonKey": "serviceLevelPercentageWithMaxCap",
+      "discountData": {
+        "discountName": "Service Level Percentage 10 Max 50",
+        "percentageValue": "10",
+        "maxDiscount": "50",
+        "active": true,
+        "description": "10 percent service level discount with 50 maximum cap",
+        "internalNotes": "Standard service level discount for repair orders",
+        "includeStartDate": true,
+        "includeEndDate": true
+      }
+    },
+    {
+      "scenario": "Service Level Percentage Discount Low Rate",
+      "testType": "serviceLevelPercentageLowRate",
+      "jsonKey": "serviceLevelPercentageLowRate",
+      "discountData": {
+        "discountName": "Service Level Percentage 5 Max 25",
+        "percentageValue": "5",
+        "maxDiscount": "25",
+        "active": true,
+        "description": "5 percent service level discount for basic service packages",
+        "internalNotes": "Entry level discount tier",
+        "includeStartDate": true,
+        "includeEndDate": true
+      }
+    },
+    {
+      "scenario": "Service Level Percentage Discount High Rate",
+      "testType": "serviceLevelPercentageHighRate",
+      "jsonKey": "serviceLevelPercentageHighRate",
+      "discountData": {
+        "discountName": "Service Level Percentage 15 Max 100",
+        "percentageValue": "15",
+        "maxDiscount": "100",
+        "active": true,
+        "description": "15 percent service level discount for premium customers",
+        "internalNotes": "Premium tier discount - approval required",
+        "includeStartDate": true,
+        "includeEndDate": true
+      }
+    },
+    {
+      "scenario": "Service Level Percentage Discount Inactive",
+      "testType": "serviceLevelPercentageInactive",
+      "jsonKey": "serviceLevelPercentageInactive",
+      "discountData": {
+        "discountName": "Service Level Percentage Inactive Test",
+        "percentageValue": "8",
+        "maxDiscount": "30",
+        "active": false,
+        "description": "Inactive service level discount for testing",
+        "internalNotes": "Test discount - do not activate in production",
+        "includeStartDate": true,
+        "includeEndDate": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "scenarios": [
+    {
+      "testType": "percentageFeeTireROLevelUpdate",
+      "jsonKey": "percentageFeeTireROLevelUpdate",
+      "description": "RO Level Price and Quantity Updates for Percentage Fee with Associated Tire",
+      "feeData": {
+        "feeName": "Percentage Fee Tire Test",
+        "feeType": "percentage",
+        "cost": "10",
+        "price": "15",
+        "taxable": true,
+        "passthrough": false,
+        "active": true,
+        "description": "Percentage-based fee for tire RO testing",
+        "internalNotes": "10% cost, 15% markup"
+      },
+      "tireKey": "tireUpdateAcrossApp",
+      "roUpdates": {
+        "newPrice": "20",
+        "newQuantity": "2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "baseInspection": {
+    "itemName": "Inspection Update Test",
+    "category": "Test Category Base",
+    "note": "initial note",
+    "checkboxes": {
+      "checkbox1": true,
+      "checkbox2": true,
+      "checkbox3": true
+    }
+  },
+  "updateScenarios": [
+    {
+      "scenario": "Update Inspection Item Name",
+      "testType": "name",
+      "jsonKey": "inspectionNameUpdate",
+      "updates": {
+        "nameSuffix": " - Updated"
+      },
+      "expectedResult": "Inspection item name updated successfully"
+    },
+    {
+      "scenario": "Update Inspection Category",
+      "testType": "category",
+      "jsonKey": "inspectionCategoryUpdate",
+      "updates": {
+        "newCategory": "Updated Category"
+      },
+      "expectedResult": "Inspection category updated successfully"
+    },
+    {
+      "scenario": "Update Inspection Note",
+      "testType": "note",
+      "jsonKey": "inspectionNoteUpdate",
+      "updates": {
+        "newNote": "test item updated"
+      },
+      "expectedResult": "Inspection note updated successfully"
+    }
+  ]
+}

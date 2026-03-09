@@ -1,0 +1,99 @@
+{
+  "baseFee": {
+    "feeName": "Percentage Fee Update Test",
+    "feeType": "percentage",
+    "cost": "10",
+    "price": "15",
+    "taxable": true,
+    "passthrough": false,
+    "active": true,
+    "description": "Original percentage fee description",
+    "internalNotes": "Original percentage fee notes"
+  },
+  "updateScenarios": [
+    {
+      "scenario": "Update Percentage Fee Name",
+      "testType": "name",
+      "jsonKey": "percentageFeeNameUpdate",
+      "updates": {
+        "nameSuffix": " - Updated"
+      },
+      "expectedResult": "Fee name should be updated and persisted"
+    },
+    {
+      "scenario": "Update Percentage Cost and Price",
+      "testType": "costPrice",
+      "jsonKey": "percentageFeeCostPriceUpdate",
+      "updates": {
+        "cost": "12",
+        "price": "18"
+      },
+      "expectedResult": "Cost should update from 10% to 12%, Price from 15% to 18%"
+    },
+    {
+      "scenario": "Update Percentage Fee Description and Notes",
+      "testType": "descriptionNotes",
+      "jsonKey": "percentageFeeDescNotesUpdate",
+      "updates": {
+        "description": "Updated percentage fee description",
+        "internalNotes": "Updated percentage fee notes"
+      },
+      "expectedResult": "Description and internal notes should be updated"
+    },
+    {
+      "scenario": "Toggle Percentage Fee Taxable",
+      "testType": "toggleTaxable",
+      "jsonKey": "percentageFeeTaxableToggle",
+      "updates": {
+        "taxable": false
+      },
+      "expectedResult": "Taxable should toggle from ON to OFF"
+    },
+    {
+      "scenario": "Toggle Percentage Fee Passthrough",
+      "testType": "togglePassthrough",
+      "jsonKey": "percentageFeePassthroughToggle",
+      "updates": {
+        "passthrough": true
+      },
+      "expectedResult": "Passthrough should toggle from OFF to ON"
+    },
+    {
+      "scenario": "Toggle Percentage Fee Active Status",
+      "testType": "toggleActive",
+      "jsonKey": "percentageFeeActiveToggle",
+      "updates": {
+        "active": false
+      },
+      "expectedResult": "Active should toggle from ON to OFF"
+    },
+    {
+      "scenario": "Update All Percentage Fee Fields",
+      "testType": "allFields",
+      "jsonKey": "percentageFeeAllFieldsUpdate",
+      "updates": {
+        "nameSuffix": " - Complete Update",
+        "cost": "8",
+        "price": "12",
+        "taxable": false,
+        "passthrough": false,
+        "active": true,
+        "description": "Completely updated percentage fee description",
+        "internalNotes": "Completely updated percentage fee notes"
+      },
+      "expectedResult": "All fields should be updated and persisted"
+    },
+    {
+      "scenario": "Associate Percentage Fee with Labor",
+      "testType": "associateItem",
+      "jsonKey": "percentageFeeAssociateLabor",
+      "updates": {
+        "associateItem": {
+          "itemType": "labor",
+          "itemKey": "laborUpdateAcrossApp"
+        }
+      },
+      "expectedResult": "Percentage fee should be associated with labor item"
+    }
+  ]
+}

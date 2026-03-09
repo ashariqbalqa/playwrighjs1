@@ -1,0 +1,16 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Customer List Group",
+      "jsonKey": "customerListGroup",
+      "type": "customer-list",
+      "selectFirstCustomer": false
+    },
+    {
+      "scenario": "Services List Group",
+      "jsonKey": "servicesListGroup",
+      "type": "services-list",
+      "selectFirstCustomer": false
+    }
+  ]
+}

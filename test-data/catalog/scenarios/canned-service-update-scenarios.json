@@ -1,0 +1,28 @@
+{
+  "updateCannedService": {
+    "testType": "updateCannedService",
+    "description": "Updates an existing canned service and validates changes are retained",
+    "jsonKey": "cannedServiceWithFee",
+    "cannedServiceSource": "cannedServiceWithFee",
+    "updates": {
+      "titleSuffix": " - Updated",
+      "items": [
+        {
+          "rowIndex": 0,
+          "updateType": "quantity",
+          "newQuantity": "3"
+        },
+        {
+          "rowIndex": 1,
+          "updateType": "quantity",
+          "newQuantity": "2.5"
+        },
+        {
+          "rowIndex": 2,
+          "updateType": "quantity",
+          "newQuantity": "6"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "scenarios": [
+    {
+      "scenario": "Regular Customer - Full Data",
+      "jsonKey": "regularFullData",
+      "customerType": "regular",
+      "customerData": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "companyName": "Automation Company",
+        "displayName": "JohnQA",
+        "phonePrimary": "2011234567",
+        "phoneSecondary": "2023456789",
+        "emailPrimary": "john.doe@autoleap.com",
+        "emailSecondary": "john.doe2@autoleap.com",
+        "address": "123 Main Street",
+        "zipCode": "12345"
+      }
+    },
+    {
+      "scenario": "Regular Customer - Minimal Data",
+      "jsonKey": "regularMinimal",
+      "customerType": "regular",
+      "customerData": {
+        "firstName": "Jane",
+        "lastName": "Smith",
+        "companyName": "",
+        "displayName": "JaneQA",
+        "phonePrimary": "5551234567",
+        "phoneSecondary": "",
+        "emailPrimary": "jane.smith@autoleap.com",
+        "emailSecondary": "",
+        "address": "",
+        "zipCode": ""
+      }
+    },
+    {
+      "scenario": "Regular Customer - With Company",
+      "jsonKey": "regularWithCompany",
+      "customerType": "regular",
+      "customerData": {
+        "firstName": "Mike",
+        "lastName": "Johnson",
+        "companyName": "TechCorp Solutions",
+        "displayName": "MikeJ",
+        "phonePrimary": "2125551234",
+        "phoneSecondary": "2125555678",
+        "emailPrimary": "mike.j@techcorp.com",
+        "emailSecondary": "mike.johnson@techcorp.com",
+        "address": "456 Business Blvd",
+        "zipCode": "10001"
+      }
+    },
+    {
+      "scenario": "Fleet Customer - Full Data",
+      "jsonKey": "fleetFullData",
+      "customerType": "fleet",
+      "customerData": {
+        "fleetName": "ABC Transport Fleet",
+        "companyName": "ABC Transport LLC",
+        "displayName": "ABC-Fleet",
+        "phonePrimary": "3015551234",
+        "phoneSecondary": "3015555678",
+        "emailPrimary": "fleet@abctransport.com",
+        "emailSecondary": "admin@abctransport.com",
+        "address": "789 Fleet Avenue",
+        "zipCode": "20850"
+      }
+    },
+    {
+      "scenario": "Fleet Customer - Minimal Data",
+      "jsonKey": "fleetMinimal",
+      "customerType": "fleet",
+      "customerData": {
+        "fleetName": "XYZ Logistics",
+        "companyName": "",
+        "displayName": "XYZ-Fleet",
+        "phonePrimary": "4155551234",
+        "phoneSecondary": "",
+        "emailPrimary": "contact@xyzlogistics.com",
+        "emailSecondary": "",
+        "address": "",
+        "zipCode": ""
+      }
+    },
+    {
+      "scenario": "Fleet Customer - Large Fleet",
+      "jsonKey": "fleetLarge",
+      "customerType": "fleet",
+      "customerData": {
+        "fleetName": "MegaShip Corporation",
+        "companyName": "MegaShip Global Inc",
+        "displayName": "MegaShip-Fleet",
+        "phonePrimary": "8005551234",
+        "phoneSecondary": "8005555678",
+        "emailPrimary": "operations@megaship.com",
+        "emailSecondary": "support@megaship.com",
+        "address": "1000 Corporate Center Dr",
+        "zipCode": "90210"
+      }
+    }
+  ]
+}

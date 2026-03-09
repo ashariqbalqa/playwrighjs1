@@ -1,0 +1,29 @@
+# Playwright
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+allure-results/
+allure-report/
+
+# Runtime output
+test-output/
+test-output.log
+migration-logs/
+.playwright-mcp/
+
+# IDE / OS
+.idea/
+.DS_Store
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Secrets
+Tokens/
+**/credentials.json
+**/*StoredCredential.json

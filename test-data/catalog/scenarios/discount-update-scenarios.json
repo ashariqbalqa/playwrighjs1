@@ -1,0 +1,71 @@
+{
+  "baseDiscount": {
+    "discountName": "Discount Update Test",
+    "percentageValue": "10",
+    "maxDiscount": "50",
+    "active": true,
+    "description": "Original description for update test",
+    "internalNotes": "Original internal notes"
+  },
+  "updateScenarios": [
+    {
+      "scenario": "Update Discount Name",
+      "testType": "name",
+      "jsonKey": "discountNameUpdate",
+      "updates": {
+        "nameSuffix": " - Updated"
+      },
+      "expectedResult": "Discount name should be updated and persisted"
+    },
+    {
+      "scenario": "Update Percentage Value",
+      "testType": "percentageValue",
+      "jsonKey": "discountPercentageUpdate",
+      "updates": {
+        "percentageValue": "15"
+      },
+      "expectedResult": "Percentage value should update from 10% to 15%"
+    },
+    {
+      "scenario": "Update Max Discount",
+      "testType": "maxDiscount",
+      "jsonKey": "discountMaxUpdate",
+      "updates": {
+        "maxDiscount": "100"
+      },
+      "expectedResult": "Max discount should update from $50 to $100"
+    },
+    {
+      "scenario": "Update Description and Notes",
+      "testType": "descriptionNotes",
+      "jsonKey": "discountDescNotesUpdate",
+      "updates": {
+        "description": "Updated description after edit",
+        "internalNotes": "Updated internal notes after edit"
+      },
+      "expectedResult": "Description and internal notes should update correctly"
+    },
+    {
+      "scenario": "Toggle Active Status",
+      "testType": "activeStatus",
+      "jsonKey": "discountActiveToggleUpdate",
+      "updates": {
+        "active": false
+      },
+      "expectedResult": "Discount should change from active to inactive"
+    },
+    {
+      "scenario": "Update All Fields",
+      "testType": "allFields",
+      "jsonKey": "discountAllFieldsUpdate",
+      "updates": {
+        "percentageValue": "20",
+        "maxDiscount": "200",
+        "description": "Fully updated description",
+        "internalNotes": "Fully updated internal notes",
+        "active": true
+      },
+      "expectedResult": "All fields should update and persist correctly"
+    }
+  ]
+}

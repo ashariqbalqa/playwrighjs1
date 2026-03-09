@@ -1,0 +1,26 @@
+{
+  "baseChecklist": {
+    "title": "InspectionList Update Test",
+    "category": "Test Category Base"
+  },
+  "updateScenarios": [
+    {
+      "scenario": "Update Inspection Checklist Title",
+      "testType": "title",
+      "jsonKey": "inspectionChecklistTitleUpdate",
+      "updates": {
+        "titleSuffix": " - Updated"
+      },
+      "expectedResult": "Inspection checklist title updated successfully"
+    },
+    {
+      "scenario": "Update Inspection Checklist Category",
+      "testType": "category",
+      "jsonKey": "inspectionChecklistCategoryUpdate",
+      "updates": {
+        "newCategory": "Updated Category"
+      },
+      "expectedResult": "Inspection checklist category updated successfully"
+    }
+  ]
+}

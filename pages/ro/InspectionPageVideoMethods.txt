@@ -1,0 +1,41 @@
+  // ========== Video Upload Validation Methods (ALP-18783 RDTP-13) ==========
+
+  /**
+   * Clicks on the gallery icon with count badge.
+   * HTML: <div class="action"><img src="assets/img/icon/gallery.svg"><div class="count-badge">1</div></div>
+   * @param {number} timeoutSeconds - Timeout in seconds (default: 10)
+   */
+  async clickGalleryIconWithBadge(timeoutSeconds = 10) {
+    const galleryIcon = this.page.locator("//div[@class='action'][.//img[contains(@src,'gallery.svg')]][.//div[@class='count-badge']]");
+    await galleryIcon.waitFor({ state: 'visible', timeout: timeoutSeconds * 1000 });
+    await galleryIcon.click();
+    console.log('✅ Clicked gallery icon with count badge');
+  }
+
+  /**
+   * Clicks on the attachment count (video thumbnail).
+   * HTML: <span class="attachment-count ng-star-inserted">1</span>
+   * @param {number} timeoutSeconds - Timeout in seconds (default: 10)
+   */
+  async clickAttachmentCount(timeoutSeconds = 10) {
+    const attachmentCount = this.page.locator("//span[contains(@class,'attachment-count') and normalize-space()='1']");
+    await attachmentCount.waitFor({ state: 'visible', timeout: timeoutSeconds * 1000 });
+    await attachmentCount.click();
+    console.log('✅ Clicked attachment count (video thumbnail)');
+  }
+
+  /**
+   * Verifies that a video element is present and its source contains 'mp4'.
+   * HTML: <video controls><source type="video/mp4" src="https://...\"></video>
+   * @param {object} expect - Playwright expect object
+   * @param {number} timeoutSeconds - Timeout in seconds (default: 10)
+   */
+  async verifyVideoSourceContainsMp4(expect, timeoutSeconds = 10) {
+    const videoSource = this.page.locator("//video//source[@type='video/mp4']");
+    await videoSource.waitFor({ state: 'visible', timeout: timeoutSeconds * 1000 });
+    await expect(videoSource).toBeVisible();
+    
+    const src = await videoSource.getAttribute('src');
+    expect(src).toContain('.mp4');
+    console.log(`✅ Verified video source contains mp4: ${src}`);
+  }
